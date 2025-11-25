@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Les 2: De Scrum Rollen - Scrum Academy</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="lesson-style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body data-lesson-id="les2">
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon">🚀</span>
+                <span class="logo-text">Scrum Academy</span>
+            </div>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="index.html#lessen" class="nav-link active">Lessen</a>
+                <a href="index.html#over" class="nav-link">Over</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <section class="lesson-header">
+        <div class="lesson-header-content">
+            <div class="breadcrumbs">
+                <a href="index.html">Home</a>
+                <span class="breadcrumb-separator">›</span>
+                <a href="index.html#lessen">Lessen</a>
+                <span class="breadcrumb-separator">›</span>
+                <span class="breadcrumb-current">Les 2</span>
+            </div>
+            <div class="lesson-header-main">
+                <div class="lesson-header-left">
+                    <div class="lesson-badge">Les 2 van 6</div>
+                    <h1 class="lesson-header-title">De Scrum Rollen</h1>
+                    <p class="lesson-header-description">
+                        Ontdek de 3 rollen: Product Owner, Scrum Master en Development Team. 
+                        Upgrade je playlist uit Les 1 naar een echte app! 🎵📱
+                    </p>
+                    <div class="lesson-meta-large">
+                        <div class="meta-item">
+                            <span class="meta-icon">⏱️</span>
+                            <div class="meta-content">
+                                <div class="meta-label">Duur</div>
+                                <div class="meta-value">78 minuten</div>
+                            </div>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-icon">📊</span>
+                            <div class="meta-content">
+                                <div class="meta-label">Niveau</div>
+                                <div class="meta-value">Beginner</div>
+                            </div>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-icon">🎯</span>
+                            <div class="meta-content">
+                                <div class="meta-label">Type</div>
+                                <div class="meta-value">Rollenspel</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lesson-header-visual">
+                    <div class="lesson-icon-large">👥</div>
+                </div>
+            </div>
+            <div class="lesson-progress">
+                <a href="les1.html" class="lesson-nav-btn">
+                    <span class="nav-arrow">←</span>
+                    <span class="nav-text">Vorige Les</span>
+                </a>
+                <div class="progress-dots">
+                    <span class="dot"></span>
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+                <a href="les3.html" class="lesson-nav-btn">
+                    <span class="nav-text">Volgende Les</span>
+                    <span class="nav-arrow">→</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <div class="lesson-container">
+        <aside class="lesson-sidebar">
+            <div class="sidebar-sticky">
+                <h3 class="sidebar-title">In deze les</h3>
+
+                <!-- 4 Gouden Groepsregels -->
+                <div class="sidebar-card" style="background: rgba(139, 92, 246, 0.1); border: 2px solid var(--primary); margin-bottom: 1.5rem;">
+                    <h4 style="color: var(--primary); margin-bottom: 1rem;">📜 4 Gouden Regels</h4>
+                    <div style="display: flex; flex-direction: column; gap: 0.5rem; font-size: 0.875rem;">
+                        <div>📱 <strong>Telefoons weg</strong></div>
+                        <div>🎧 <strong>Iedereen doet mee</strong></div>
+                        <div>🤝 <strong>Respecteer elkaar</strong></div>
+                        <div>⏰ <strong>Let op de tijd</strong></div>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <main class="lesson-content">
+            <div class="accordion-controls">
+                <button id="expandAll" class="accordion-control-btn">📂 Alles Openen</button>
+                <button id="collapseAll" class="accordion-control-btn">📁 Alles Sluiten</button>
+            </div>
+
+            <div class="accordion-section">
+                <div class="accordion-header">
+                    <div class="accordion-header-left">
+                        <div class="accordion-number">1</div>
+                        <div class="accordion-title-wrapper">
+                            <h2 class="accordion-title">🎯 Leerdoelen</h2>
+                            <div class="accordion-subtitle">
+                                <span>⏱️ 2 min</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-icon">▼</div>
+                </div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="info-box info-primary">
+                            <p class="info-title">Na deze les kan je:</p>
+                            <ul class="checklist">
+                                <li>✅ De 3 rollen in Scrum (Product Owner, Scrum Master, Development Team) uitleggen en weten wat ze doen</li>
+                                <li>✅ Zien welke rol wat doet en waarom dit belangrijk is voor een team</li>
+                                <li>✅ Fouten herkennen die teams vaak maken (bijvoorbeeld: Product Owner die zelf gaat bouwen)</li>
+                                <li>✅ In een groep werken met verschillende rollen en elkaar helpen</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-section">
+                <div class="accordion-header">
+                    <div class="accordion-header-left">
+                        <div class="accordion-number">2</div>
+                        <div class="accordion-title-wrapper">
+                            <h2 class="accordion-title">👋 Opening</h2>
+                            <div class="accordion-subtitle">
+                                <span>⏱️ 5 min</span> • <span>💬 Terugblik</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-icon">▼</div>
+                </div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="content-block">
+                            <h3>🔗 Terugblik Les 1: De Playlist Challenge</h3>
+                            <p><strong>Snelle check - steek je hand op:</strong></p>
+                            <ul>
+                                <li>"Wie kan de 3 pilaren van Scrum nog opnoemen?" → Transparantie, Inspectie, Aanpassing ✅</li>
+                                <li>"Bij welke sprint was jullie playlist het best?" → Sprint 3! (met feedback)</li>
+                                <li>"Waarom werd elke sprint beter?" → Leren van elkaar + aanpassen</li>
+                            </ul>
+                        </div>
+
+                        <div class="highlight-box success" style="margin-top: 1.5rem;">
+                            <div class="highlight-icon">🎵</div>
+                            <div class="highlight-content">
+                                <h4>Van Playlist naar App!</h4>
+                                <p><strong>Les 1:</strong> Jullie maakten playlists (CONTENT)</p>
+                                <p><strong>Les 2:</strong> Jullie ontwerpen een playlist-app (PRODUCT)</p>
+                                <p style="margin-top: 0.5rem;"><strong>→ Zie je de upgrade? Van maker naar ontwikkelaar! 🚀</strong></p>
+                            </div>
+                        </div>
+
+                        <div class="content-block" style="margin-top: 1.5rem;">
+                            <h3>Intro: Een Voetbalteam</h3>
+                            <p>Gebruik een metafoor die ze kennen:</p>
+                            <blockquote>
+                                "Een Scrum team is als een voetbalteam. Je hebt verschillende posities 
+                                (keeper, verdedigers, aanvallers), maar één doel: winnen! 
+                                <br><br>
+                                Bij Scrum hebben we ook verschillende <strong>rollen</strong> met één doel: 
+                                een goed product maken.
+                                <br><br>
+                                Vandaag leren we die 3 rollen kennen. En je mag ze zelf uitproberen bij 
+                                het ontwerpen van jullie playlist-app!"
+                            </blockquote>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-section">
+                <div class="accordion-header">
+                    <div class="accordion-header-left">
+                        <div class="accordion-number">3</div>
+                        <div class="accordion-title-wrapper">
+                            <h2 class="accordion-title">📚 De 3 Scrum Rollen</h2>
+                            <div class="accordion-subtitle">
+                                <span>⏱️ 20 min</span> • <span>🎯 Product Owner, Scrum Master, Team</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-icon">▼</div>
+                </div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="highlight-box primary">
+                            <div class="highlight-icon">👥</div>
+                            <div class="highlight-content">
+                                <h4>3 Rollen, 1 Team</h4>
+                                <p>Elk Scrum team heeft <strong>exact 3 rollen</strong>. Elke rol heeft zijn eigen verantwoordelijkheden!</p>
+                            </div>
+                        </div>
+                        <div class="pillars-grid">
+                            <div class="pillar-card">
+                                <div class="pillar-number">1</div>
+                                <div class="pillar-icon">🎯</div>
+                                <h3>Product Owner</h3>
+                                <p class="pillar-definition">De "WAT" persoon</p>
+                                <div class="pillar-example">
+                                    <strong>Verantwoordelijkheden:</strong>
+                                    <ul>
+                                        <li>Spreekt namens de klant</li>
+                                        <li>Houdt Product Backlog bij</li>
+                                        <li>Bepaalt prioriteiten</li>
+                                        <li>Accepteert/weigert werk</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="pillar-card">
+                                <div class="pillar-number">2</div>
+                                <div class="pillar-icon">🛡️</div>
+                                <h3>Scrum Master</h3>
+                                <p class="pillar-definition">De "HOE" coach</p>
+                                <div class="pillar-example">
+                                    <strong>Verantwoordelijkheden:</strong>
+                                    <ul>
+                                        <li>Scrum regels bewaken</li>
+                                        <li>Beschermt team</li>
+                                        <li>Lost obstakels op</li>
+                                        <li>Helpt team verbeteren</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="pillar-card">
+                                <div class="pillar-number">3</div>
+                                <div class="pillar-icon">⚙️</div>
+                                <h3>Development Team</h3>
+                                <p class="pillar-definition">De "MAKERS"</p>
+                                <div class="pillar-example">
+                                    <strong>Verantwoordelijkheden:</strong>
+                                    <ul>
+                                        <li>Bouwen het product</li>
+                                        <li>Zelforganiserend</li>
+                                        <li>3-9 personen</li>
+                                        <li>Gelijkwaardig</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. Playlist App Challenge 2.0 -->
+            <div class="accordion-section">
+                <div class="accordion-header">
+                    <div class="accordion-header-left">
+                        <div class="accordion-number">4</div>
+                        <div class="accordion-title-wrapper">
+                            <h2 class="accordion-title">🎵 Playlist App Challenge 2.0</h2>
+                            <div class="accordion-subtitle">
+                                <span>⏱️ 25 min</span> • <span>📱 Van Playlist naar App!</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-icon">▼</div>
+                </div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="highlight-box success">
+                            <div class="highlight-icon">🎯</div>
+                            <div class="highlight-content">
+                                <h4>De Upgrade van Les 1!</h4>
+                                <p>In Les 1 maakten jullie playlists. Nu gaan jullie een <strong>app ontwerpen</strong> 
+                                waarin mensen hun feest-playlists kunnen maken en delen! 📱</p>
+                            </div>
+                        </div>
+
+                        <div class="highlight-box primary" style="margin-top: 1.5rem;">
+                            <div class="highlight-icon">🔗</div>
+                            <div class="highlight-content">
+                                <h4>Koppeling met Les 1</h4>
+                                <p>Herinner je nog jullie playlists? Die waren goed, maar...</p>
+                                <ul style="margin-top: 0.5rem;">
+                                    <li>❌ Alleen op papier - niet makkelijk te delen</li>
+                                    <li>❌ Geen likes of comments van vrienden</li>
+                                    <li>❌ Niet bewaren voor later</li>
+                                </ul>
+                                <p style="margin-top: 0.5rem;"><strong>Daarom maken we nu een APP! 🚀</strong></p>
+                            </div>
+                        </div>
+
+                        <div class="info-box info-warning" style="margin: 1.5rem 0;">
+                            <p><strong>⚠️ Kun je niet in een groep werken?</strong></p>
+                            <p>Geen probleem! Je doet deze opdracht solo door alle 3 rollen zelf te spelen:</p>
+                            
+                            <div style="margin-top: 1rem;">
+                                <strong>📋 Fase 1: Product Owner (8 min)</strong>
+                                <ul style="margin-top: 0.5rem;">
+                                    <li>Schrijf 5 features voor de Playlist App</li>
+                                    <li>Kies top 3 features (wat is het belangrijkst?)</li>
+                                    <li>Schrijf op: "Waarom koos ik deze 3?"</li>
+                                </ul>
+                            </div>
+
+                            <div style="margin-top: 1rem;">
+                                <strong>🎯 Fase 2: Scrum Master (3 min)</strong>
+                                <ul style="margin-top: 0.5rem;">
+                                    <li>Plan je tijd: Scherm 1 (8 min), Scherm 2 (8 min)</li>
+                                    <li>Maak een to-do lijst van wat je gaat tekenen</li>
+                                </ul>
+                            </div>
+
+                            <div style="margin-top: 1rem;">
+                                <strong>💻 Fase 3: Development Team (18 min)</strong>
+                                <ul style="margin-top: 0.5rem;">
+                                    <li>Teken 2 app schermen op A3 papier</li>
+                                    <li>Na 8 min: Check met docent (1 min)</li>
+                                    <li>Gebruik de features die je als Product Owner koos</li>
+                                </ul>
+                            </div>
+
+                            <div style="margin-top: 1rem;">
+                                <strong>✅ Fase 4: Product Owner Review (3 min)</strong>
+                                <ul style="margin-top: 0.5rem;">
+                                    <li>Kijk kritisch naar je werk: Zitten alle features erin?</li>
+                                    <li>Schrijf: "Wat zou ik verbeteren?"</li>
+                                </ul>
+                            </div>
+
+                            <div style="margin-top: 1rem;">
+                                <strong>🔄 Fase 5: Feedback (5 min)</strong>
+                                <ul style="margin-top: 0.5rem;">
+                                    <li>Vraag 1 klasgenoot om 30 sec te kijken</li>
+                                    <li>Noteer de feedback die je krijgt</li>
+                                </ul>
+                            </div>
+
+                            <p style="margin-top: 1rem;"><strong>💡 Docent check-in momenten:</strong> Minuut 8, 18 en 35</p>
+                            <p><strong>Je leert precies hetzelfde:</strong> wat elke rol doet en hoe ze samenwerken! 💪</p>
+                        </div>
+
+                        <h3 style="margin-top: 2rem;">📋 Voorbereiding (5 min)</h3>
+                        <div class="steps-list">
+                            <div class="step">
+                                <div class="step-number">1</div>
+                                <div class="step-content">
+                                    <h4>Groepsindeling</h4>
+                                    <p>Groepen van 4 personen (docent verdeelt)</p>
+                                </div>
+                            </div>
+                            <div class="step">
+                                <div class="step-number">2</div>
+                                <div class="step-content">
+                                    <h4>Rollen verdelen</h4>
+                                    <p>1x Product Owner, 1x Scrum Master, 2x Development Team (gebruik rolkaarten!)</p>
+                                </div>
+                            </div>
+                            <div class="step">
+                                <div class="step-number">3</div>
+                                <div class="step-content">
+                                    <h4>Materiaal</h4>
+                                    <p>A3 papier, stiften, post-its per groep</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <h3 style="margin-top: 2rem;">🚀 De Challenge (17 min)</h3>
+
+                        <div class="sprint-card" style="margin-bottom: 1.5rem;">
+                            <div class="sprint-header">
+                                <span class="sprint-badge">Fase 1</span>
+                                <span class="sprint-time">3 min</span>
+                            </div>
+                            <h4>Product Owner Briefing</h4>
+                            <p><strong>Product Owner bedenkt en deelt (2 min):</strong></p>
+                            <ul>
+                                <li>Doel van de app: "Ik wil dat mensen..."</li>
+                                <li>Belangrijkste feature: "Het allerbelangrijkste is..."</li>
+                                <li>Voor wie: "Onze gebruikers zijn..."</li>
+                            </ul>
+                            <p style="margin-top: 0.75rem;"><strong>Team luistert en stelt vragen (1 min)</strong></p>
+                            <div class="sprint-tip">
+                                💡 <strong>Voorbeeld:</strong> "Ik wil een app waar mensen playlists maken voor feesten 
+                                en die kunnen delen. Het belangrijkste is dat het super makkelijk is."
+                            </div>
+                        </div>
+
+                        <div class="sprint-card" style="margin-bottom: 1.5rem;">
+                            <div class="sprint-header">
+                                <span class="sprint-badge">Fase 2</span>
+                                <span class="sprint-time">5 min</span>
+                            </div>
+                            <h4>Team Brainstorm Features</h4>
+                            <p><strong>Schrijf features op post-its (4 min):</strong></p>
+                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin: 1rem 0; font-size: 0.9rem;">
+                                <div>Nummers toevoegen</div>
+                                <div>Shuffle functie</div>
+                                <div>Likes geven</div>
+                                <div>Reacties plaatsen</div>
+                                <div>Delen via social</div>
+                                <div>Offline modus</div>
+                                <div>Thema kiezen</div>
+                                <div>Samen maken</div>
+                            </div>
+                            <p><strong>Product Owner prioriteert (1 min):</strong> "DIT is must-have!"</p>
+                        </div>
+
+                        <div class="sprint-card featured" style="margin-bottom: 1.5rem;">
+                            <div class="sprint-header">
+                                <span class="sprint-badge">Fase 3</span>
+                                <span class="sprint-time">9 min</span>
+                            </div>
+                            <h4>App Scherm Ontwerpen</h4>
+                            <p><strong>Teken 2-3 schermen op A3 (7 min):</strong></p>
+                            <ol style="margin: 1rem 0;">
+                                <li><strong>Scherm 1:</strong> Home/Overzicht (wat zie je als je opent?)</li>
+                                <li><strong>Scherm 2:</strong> Playlist Maken (hoe voeg je nummers toe?)</li>
+                                <li><strong>Scherm 3:</strong> Delen (optioneel)</li>
+                            </ol>
+                            <div class="sprint-tip">
+                                💡 Teken rechthoek = telefoon. Gebruik vakjes voor knoppen. Niet mooi, wel duidelijk!
+                            </div>
+                            <p><strong>Rollen tijdens tekenen:</strong></p>
+                            <ul>
+                                <li><strong>Product Owner:</strong> Checkt: "Klopt dit met mijn visie?"</li>
+                                <li><strong>Scrum Master:</strong> "Nog 3 min! Focus op belangrijkste!"</li>
+                                <li><strong>Team:</strong> Verdeelt: wie tekent wat?</li>
+                            </ul>
+                            <p style="margin-top: 0.75rem;"><strong>Product Owner Acceptatie (2 min):</strong> Geeft feedback op ontwerp</p>
+                        </div>
+
+                        <h3 style="margin-top: 2rem;">💭 Reflectie (3 min)</h3>
+                        <p><strong>App Showcase (2 min):</strong> 2-3 groepen presenteren (1 min/groep)</p>
+                        <ul>
+                            <li>Product Owner: "Onze app is voor... en kan..." (30 sec)</li>
+                            <li>Team: Laat schermen zien (30 sec)</li>
+                        </ul>
+                        
+                        <p style="margin-top: 1rem;"><strong>Bespreek (1 min):</strong></p>
+                        <ul>
+                            <li>"Welke app zou je echt willen hebben?"</li>
+                            <li>"Zag je de rollen in actie?"</li>
+                            <li>"Was dit makkelijker dan Les 1?"</li>
+                        </ul>
+
+                        <div class="info-box info-success" style="margin-top: 1.5rem;">
+                            <p><strong>🎯 Wat leerden jullie?</strong></p>
+                            <ul>
+                                <li><strong>Product Owner:</strong> Geeft visie (WAT/WAAROM)</li>
+                                <li><strong>Scrum Master:</strong> Helpt organiseren, let op tijd</li>
+                                <li><strong>Team:</strong> Beslist HOE en maakt het</li>
+                            </ul>
+                        </div>
+
+                        <div class="highlight-box primary" style="margin-top: 1.5rem;">
+                            <div class="highlight-icon">🔗</div>
+                            <div class="highlight-content">
+                                <h4>De Progressie: Les 1 → Les 2</h4>
+                                <p><strong>Les 1:</strong> Content maken (playlist) + iteratief werken</p>
+                                <p><strong>Les 2:</strong> Product ontwerpen (app) + rollen gebruiken</p>
+                                <p style="margin-top: 0.5rem;"><strong>Zie je het? Je groeit! 🌱→🌳</strong></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-section">
+                <div class="accordion-header">
+                    <div class="accordion-header-left">
+                        <div class="accordion-number">5</div>
+                        <div class="accordion-title-wrapper">
+                            <h2 class="accordion-title">⚠️ Veelgemaakte Fouten</h2>
+                            <div class="accordion-subtitle">
+                                <span>⏱️ 10 min</span> • <span>❌ vs ✅ Veel voorbeelden!</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-icon">▼</div>
+                </div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="highlight-box warning">
+                            <div class="highlight-icon">⚠️</div>
+                            <div class="highlight-content">
+                                <h4>Let op! Deze fouten zie je vaak bij teams</h4>
+                                <p>Herken je ze? Dan kun je ze aanpassen!</p>
+                            </div>
+                        </div>
+
+                        <h3 style="margin-top: 2rem;">🎯 Product Owner Fouten</h3>
+                        
+                        <div class="comparison-grid">
+                            <div class="comparison-card bad">
+                                <div class="comparison-icon">❌</div>
+                                <h4>FOUT #1: Micromanagement</h4>
+                                <p><strong>Situatie:</strong> Product Owner zegt exact HOE het moet</p>
+                                <p><strong>Voorbeeld feest:</strong> "Hang de slingers ZO op, gebruik DEZE kleuren, koop het bij DEZE winkel..."</p>
+                                <p><strong>Voorbeeld app:</strong> "Maak de knop 25 pixels groot, gebruik deze code, zet het hier..."</p>
+                                <p class="comparison-result">→ Team kan niet zelf denken! Frustratie! 😤</p>
+                            </div>
+                            <div class="comparison-card good">
+                                <div class="comparison-icon">✅</div>
+                                <h4>GOED #1: Visie & Vrijheid</h4>
+                                <p><strong>Situatie:</strong> Product Owner vertelt WAT en WAAROM</p>
+                                <p><strong>Voorbeeld feest:</strong> "Ik wil een neon-thema want het moet Instagrammable zijn. Jullie bedenken hoe!"</p>
+                                <p><strong>Voorbeeld app:</strong> "Gebruikers moeten makkelijk kunnen inloggen. Maak het simpel!"</p>
+                                <p class="comparison-result">→ Team heeft creativiteit & eigenaarschap! 💪</p>
+                            </div>
+                        </div>
+
+                        <div class="comparison-grid">
+                            <div class="comparison-card bad">
+                                <div class="comparison-icon">❌</div>
+                                <h4>FOUT #2: Geen prioriteiten</h4>
+                                <p><strong>Situatie:</strong> "Alles is even belangrijk!"</p>
+                                <p><strong>Voorbeeld:</strong> Product Owner zegt: "We moeten locatie regelen, DJ boeken, uitnodigingen maken... allemaal tegelijk!"</p>
+                                <p class="comparison-result">→ Team weet niet waar te beginnen! Chaos! 😵</p>
+                            </div>
+                            <div class="comparison-card good">
+                                <div class="comparison-icon">✅</div>
+                                <h4>GOED #2: Duidelijke prioriteit</h4>
+                                <p><strong>Situatie:</strong> "EERST dit, DAN dat"</p>
+                                <p><strong>Voorbeeld:</strong> "Eerst locatie! Als we die niet hebben, heeft de rest geen zin. Daarna DJ."</p>
+                                <p class="comparison-result">→ Team weet waar te focussen! Duidelijkheid! ✨</p>
+                            </div>
+                        </div>
+
+                        <div class="comparison-grid">
+                            <div class="comparison-card bad">
+                                <div class="comparison-icon">❌</div>
+                                <h4>FOUT #3: Geen feedback geven</h4>
+                                <p><strong>Situatie:</strong> Product Owner laat team werken, zegt niks</p>
+                                <p><strong>Voorbeeld:</strong> Team: "We hebben dit gemaakt!" Product Owner: "Oh... dat wilde ik niet..."</p>
+                                <p class="comparison-result">→ Te laat! Verspilde tijd! ⏰</p>
+                            </div>
+                            <div class="comparison-card good">
+                                <div class="comparison-icon">✅</div>
+                                <h4>GOED #3: Regelmatig checken</h4>
+                                <p><strong>Situatie:</strong> Product Owner kijkt tussendoor mee</p>
+                                <p><strong>Voorbeeld:</strong> Product Owner: "Goed bezig! Wel graag meer roze erbij." Team past meteen aan.</p>
+                                <p class="comparison-result">→ Voorkom verrassingen! Samenwerking! 🤝</p>
+                            </div>
+                        </div>
+
+                        <h3 style="margin-top: 2rem;">🛡️ Scrum Master Fouten</h3>
+
+                        <div class="comparison-grid">
+                            <div class="comparison-card bad">
+                                <div class="comparison-icon">❌</div>
+                                <h4>FOUT #4: Gaat zelf bouwen</h4>
+                                <p><strong>Situatie:</strong> Scrum Master vergeet zijn rol en gaat meewerken aan product</p>
+                                <p><strong>Voorbeeld:</strong> Scrum Master begint zelf decoratie te maken ipv team te helpen</p>
+                                <p class="comparison-result">→ Niemand let op proces! Tijd overschreden! ⏱️</p>
+                            </div>
+                            <div class="comparison-card good">
+                                <div class="comparison-icon">✅</div>
+                                <h4>GOED #4: Faciliteert proces</h4>
+                                <p><strong>Situatie:</strong> Scrum Master blijft in zijn rol als coach</p>
+                                <p><strong>Voorbeeld:</strong> Scrum Master: "We hebben nog 3 minuten. Iedereen aan het woord geweest? Hulp nodig?"</p>
+                                <p class="comparison-result">→ Team werkt georganiseerd! Binnen tijd! ✅</p>
+                            </div>
+                        </div>
+
+                        <div class="comparison-grid">
+                            <div class="comparison-card bad">
+                                <div class="comparison-icon">❌</div>
+                                <h4>FOUT #5: Te streng/controllerend</h4>
+                                <p><strong>Situatie:</strong> Scrum Master is een dictator: "JIJ doet dit! JIJ doet dat!"</p>
+                                <p><strong>Voorbeeld:</strong> "Sarah, ga DIT doen. Mark, jij DAT. Nu meteen!"</p>
+                                <p class="comparison-result">→ Team voelt zich gecommandeerd! Geen plezier! 😠</p>
+                            </div>
+                            <div class="comparison-card good">
+                                <div class="comparison-icon">✅</div>
+                                <h4>GOED #5: Ondersteunend & behulpzaam</h4>
+                                <p><strong>Situatie:</strong> Scrum Master helpt team zichzelf organiseren</p>
+                                <p><strong>Voorbeeld:</strong> "Wie wil wat oppakken? Sarah, lukt het? Mark, hulp nodig?"</p>
+                                <p class="comparison-result">→ Team voelt zich gesteund! Motivatie! 🌟</p>
+                            </div>
+                        </div>
+
+                        <div class="comparison-grid">
+                            <div class="comparison-card bad">
+                                <div class="comparison-icon">❌</div>
+                                <h4>FOUT #6: Lost problemen OP voor team</h4>
+                                <p><strong>Situatie:</strong> Scrum Master springt er meteen in en lost alles zelf op</p>
+                                <p><strong>Voorbeeld:</strong> Team: "We weten niet..." Scrum Master: "Ik doe het wel even!"</p>
+                                <p class="comparison-result">→ Team leert niks! Afhankelijk! 🤷</p>
+                            </div>
+                            <div class="comparison-card good">
+                                <div class="comparison-icon">✅</div>
+                                <h4>GOED #6: Helpt team zelf oplossen</h4>
+                                <p><strong>Situatie:</strong> Scrum Master faciliteert dat team het zelf uitzoekt</p>
+                                <p><strong>Voorbeeld:</strong> Scrum Master: "Wat denken jullie? Wat zijn opties? Laten we samen kijken."</p>
+                                <p class="comparison-result">→ Team leert & groeit! Zelfstandigheid! 💪</p>
+                            </div>
+                        </div>
+
+                        <h3 style="margin-top: 2rem;">⚙️ Development Team Fouten</h3>
+
+                        <div class="comparison-grid">
+                            <div class="comparison-card bad">
+                                <div class="comparison-icon">❌</div>
+                                <h4>FOUT #7: Te afhankelijk van Product Owner</h4>
+                                <p><strong>Situatie:</strong> Team vraagt constant: "Mag dit? Is dit goed?"</p>
+                                <p><strong>Voorbeeld:</strong> "Product Owner, mogen we blauw gebruiken? Product Owner, is dit oké?"</p>
+                                <p class="comparison-result">→ Geen zelfstandigheid! Langzaam! 🐌</p>
+                            </div>
+                            <div class="comparison-card good">
+                                <div class="comparison-icon">✅</div>
+                                <h4>GOED #7: Beslissen & tonen</h4>
+                                <p><strong>Situatie:</strong> Team beslist zelf en toont resultaat</p>
+                                <p><strong>Voorbeeld:</strong> "We hebben gekozen voor blauw en roze. Wat vind je ervan?"</p>
+                                <p class="comparison-result">→ Zelforganiserend! Snel! ⚡</p>
+                            </div>
+                        </div>
+
+                        <div class="comparison-grid">
+                            <div class="comparison-card bad">
+                                <div class="comparison-icon">❌</div>
+                                <h4>FOUT #8: Eén persoon doet alles</h4>
+                                <p><strong>Situatie:</strong> Eén teamlid neemt over, rest doet niks</p>
+                                <p><strong>Voorbeeld:</strong> Lisa maakt alles. Mark en Sarah zitten op hun telefoon.</p>
+                                <p class="comparison-result">→ Geen teamwork! Unfair! 😤</p>
+                            </div>
+                            <div class="comparison-card good">
+                                <div class="comparison-icon">✅</div>
+                                <h4>GOED #8: Verdelen & samenwerken</h4>
+                                <p><strong>Situatie:</strong> Iedereen heeft een taak, werken samen</p>
+                                <p><strong>Voorbeeld:</strong> Lisa: decoratie, Mark: muziek, Sarah: uitnodigingen. Ze helpen elkaar!</p>
+                                <p class="comparison-result">→ Echt teamwork! Fair! 🤝</p>
+                            </div>
+                        </div>
+
+                        <div class="info-box info-success">
+                            <p><strong>💡 Onthoud:</strong></p>
+                            <ul>
+                                <li><strong>Product Owner:</strong> Geef visie, NIET exact instructies</li>
+                                <li><strong>Scrum Master:</strong> Coach het team, doe NIET het werk</li>
+                                <li><strong>Team:</strong> Wees zelfstandig, vraag NIET alles</li>
+                            </ul>
+                            <p style="margin-top: 1rem;"><strong>→ Dan werkt Scrum perfect! ✨</strong></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6. Interactieve Quiz -->
+            <div class="accordion-section">
+                <div class="accordion-header">
+                    <div class="accordion-header-left">
+                        <div class="accordion-number">6</div>
+                        <div class="accordion-title-wrapper">
+                            <h2 class="accordion-title">🎮 Interactieve Quiz</h2>
+                            <div class="accordion-subtitle">
+                                <span>⏱️ 8 min</span> • <span>📝 Test je kennis!</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-icon">▼</div>
+                </div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="highlight-box success">
+                            <div class="highlight-icon">🎯</div>
+                            <div class="highlight-content">
+                                <h4>Check je kennis over de Scrum rollen!</h4>
+                                <p>Klik op de knop voor het antwoord. Geen stress - dit is oefenen! 😊</p>
+                            </div>
+                        </div>
+
+                        <!-- Quiz Question 1 -->
+                        <div class="quiz-question" style="margin-top: 2rem;">
+                            <div class="quiz-header">
+                                <span class="quiz-number">Vraag 1</span>
+                            </div>
+                            <h4 class="quiz-text">De Product Owner beslist dat de app eerst een inlogfunctie moet hebben, daarna messaging. Welke pilaar van Scrum zie je hier?</h4>
+                            <button class="quiz-button" onclick="toggleAnswer('answer1')">
+                                <span>💡 Toon Antwoord</span>
+                            </button>
+                            <div id="answer1" class="quiz-answer" style="display: none;">
+                                <div class="quiz-answer-correct">
+                                    <strong>✅ Correct Antwoord:</strong> <strong>Transparantie!</strong>
+                                    <p style="margin-top: 0.5rem;">De Product Owner maakt duidelijk WAT belangrijk is en in welke volgorde. Iedereen kan zien wat de prioriteiten zijn. Dat is transparant werken!</p>
+                                    <p><strong>💡 Extra:</strong> Dit is ook de verantwoordelijkheid van de Product Owner: prioriteiten bepalen!</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Quiz Question 2 -->
+                        <div class="quiz-question">
+                            <div class="quiz-header">
+                                <span class="quiz-number">Vraag 2</span>
+                            </div>
+                            <h4 class="quiz-text">Een teamlid vraagt: "Mag ik blauw gebruiken voor de knop?" Wie moet hier op antwoorden: de Product Owner of het Development Team zelf?</h4>
+                            <button class="quiz-button" onclick="toggleAnswer('answer2')">
+                                <span>💡 Toon Antwoord</span>
+                            </button>
+                            <div id="answer2" class="quiz-answer" style="display: none;">
+                                <div class="quiz-answer-correct">
+                                    <strong>✅ Correct Antwoord:</strong> <strong>Het Development Team zelf!</strong>
+                                    <p style="margin-top: 0.5rem;">Het team beslist HOE ze dingen maken (inclusief kleuren, techniek, aanpak). De Product Owner vertelt alleen WAT er moet komen, niet HOE het er precies uit moet zien.</p>
+                                    <p><strong>💡 Extra:</strong> Als het team bij elke kleine beslissing de Product Owner vraagt, zijn ze niet zelforganiserend!</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Quiz Question 3 -->
+                        <div class="quiz-question">
+                            <div class="quiz-header">
+                                <span class="quiz-number">Vraag 3</span>
+                            </div>
+                            <h4 class="quiz-text">Tijdens het werken zegt de Scrum Master: "We hebben nog 2 minuten! Iedereen aan het woord geweest?" Wat doet de Scrum Master hier goed?</h4>
+                            <button class="quiz-button" onclick="toggleAnswer('answer3')">
+                                <span>💡 Toon Antwoord</span>
+                            </button>
+                            <div id="answer3" class="quiz-answer" style="display: none;">
+                                <div class="quiz-answer-correct">
+                                    <strong>✅ Correct Antwoord:</strong> <strong>De Scrum Master bewaakt de tijd EN zorgt dat iedereen meedoet!</strong>
+                                    <p style="margin-top: 0.5rem;">Dit zijn 2 belangrijke taken van de Scrum Master:</p>
+                                    <ul style="margin-top: 0.5rem;">
+                                        <li><strong>Timeboxing bewaken</strong> - Let op de tijd</li>
+                                        <li><strong>Team faciliteren</strong> - Zorgt dat iedereen input kan geven</li>
+                                    </ul>
+                                    <p><strong>💡 Extra:</strong> De Scrum Master doet dit zonder het werk zelf te doen - hij/zij coacht!</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Quiz Question 4 -->
+                        <div class="quiz-question">
+                            <div class="quiz-header">
+                                <span class="quiz-number">Vraag 4</span>
+                            </div>
+                            <h4 class="quiz-text">Situatie: Lisa maakt het hele ontwerp. Mark en Sarah zitten op hun telefoon. Wat is hier het probleem?</h4>
+                            <button class="quiz-button" onclick="toggleAnswer('answer4')">
+                                <span>💡 Toon Antwoord</span>
+                            </button>
+                            <div id="answer4" class="quiz-answer" style="display: none;">
+                                <div class="quiz-answer-wrong">
+                                    <strong>❌ Probleem:</strong> <strong>Het Development Team werkt niet als TEAM!</strong>
+                                    <p style="margin-top: 0.5rem;">In Scrum is het Development Team <strong>gezamenlijk verantwoordelijk</strong>. Eén persoon die alles doet = niet Scrum!</p>
+                                    <p><strong>🛡️ Wat moet de Scrum Master doen?</strong> Ingrijpen! "Mark, Sarah - wat kunnen jullie oppakken? Lisa, waar heb je hulp bij nodig?"</p>
+                                    <p><strong>💡 Belangrijk:</strong> Iedereen moet bijdragen. Geen passagiers!</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Quiz Question 5 -->
+                        <div class="quiz-question">
+                            <div class="quiz-header">
+                                <span class="quiz-number">Vraag 5</span>
+                            </div>
+                            <h4 class="quiz-text">De Product Owner zegt: "Maak de uitnodiging, gebruik DEZE template, DIT lettertype, ZO opslaan..." Wat gaat hier fout?</h4>
+                            <button class="quiz-button" onclick="toggleAnswer('answer5')">
+                                <span>💡 Toon Antwoord</span>
+                            </button>
+                            <div id="answer5" class="quiz-answer" style="display: none;">
+                                <div class="quiz-answer-wrong">
+                                    <strong>❌ Probleem:</strong> <strong>Micromanagement!</strong>
+                                    <p style="margin-top: 0.5rem;">De Product Owner vertelt niet alleen <strong>WAT</strong> (uitnodiging), maar ook exact <strong>HOE</strong> (template, lettertype, opslaan). Dat is de taak van het team!</p>
+                                    <p><strong>✅ Beter:</strong> "We hebben een uitnodiging nodig die opvalt en duidelijk de info toont. Jullie maken hem!"</p>
+                                    <p><strong>💡 Onthoud:</strong> Product Owner = WAT en WAAROM. Team = HOE!</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Quiz Question 6 -->
+                        <div class="quiz-question">
+                            <div class="quiz-header">
+                                <span class="quiz-number">Vraag 6</span>
+                            </div>
+                            <h4 class="quiz-text">Welke uitspraak past NIET bij de Scrum Master rol?</h4>
+                            <div style="margin-top: 1rem;">
+                                <button class="quiz-option" onclick="toggleAnswer('answer6a')">
+                                    <span>A) "Ik zie dat jullie ruzie hebben, laten we het samen oplossen"</span>
+                                </button>
+                                <div id="answer6a" class="quiz-answer" style="display: none;">
+                                    <div class="quiz-answer-info">
+                                        <strong>🛡️ Dit is WEL Scrum Master!</strong>
+                                        <p>De Scrum Master helpt het team beter samenwerken en lost obstakels op. Conflicten aanpakken hoort daarbij!</p>
+                                    </div>
+                                </div>
+
+                                <button class="quiz-option" onclick="toggleAnswer('answer6b')">
+                                    <span>B) "Laat mij even die code schrijven, dat gaat sneller"</span>
+                                </button>
+                                <div id="answer6b" class="quiz-answer" style="display: none;">
+                                    <div class="quiz-answer-correct">
+                                        <strong>✅ Dit is NIET Scrum Master!</strong>
+                                        <p>De Scrum Master doet NIET het werk van het team! De Scrum Master faciliteert, coacht en verwijdert obstakels - maar schrijft geen code, maakt geen ontwerpen. Dat is voor het Development Team!</p>
+                                        <p><strong>💡 Als Scrum Master dit doet = grote fout!</strong> Dan is er niemand die op het proces let!</p>
+                                    </div>
+                                </div>
+
+                                <button class="quiz-option" onclick="toggleAnswer('answer6c')">
+                                    <span>C) "We lopen uit, laten we focussen op de hoofdtaak"</span>
+                                </button>
+                                <div id="answer6c" class="quiz-answer" style="display: none;">
+                                    <div class="quiz-answer-info">
+                                        <strong>🛡️ Dit is WEL Scrum Master!</strong>
+                                        <p>Tijd bewaken en het team helpen gefocust blijven is een kerntaak van de Scrum Master!</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Quiz Summary -->
+                        <div class="info-box info-primary" style="margin-top: 2rem;">
+                            <p><strong>🎉 Quiz afgerond?</strong></p>
+                            <p>Bespreek kort met de klas:</p>
+                            <ul>
+                                <li>Welke vraag vond je lastig?</li>
+                                <li>Herken je deze situaties uit het rollenspel?</li>
+                                <li>Wat is de belangrijkste les die je meeneemt?</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 7. Afsluiting -->
+            <div class="accordion-section">
+                <div class="accordion-header">
+                    <div class="accordion-header-left">
+                        <div class="accordion-number">7</div>
+                        <div class="accordion-title-wrapper">
+                            <h2 class="accordion-title">🎯 Afsluiting</h2>
+                            <div class="accordion-subtitle">
+                                <span>⏱️ 5 min</span> • <span>📝 Samenvatting</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-icon">▼</div>
+                </div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="content-block">
+                            <h3>Wat heb je geleerd?</h3>
+                            <ul>
+                                <li>🎯 <strong>Product Owner</strong> = WAT persoon (bepaalt wat belangrijk is)</li>
+                                <li>🛡️ <strong>Scrum Master</strong> = HOE coach (helpt team samenwerken)</li>
+                                <li>⚙️ <strong>Development Team</strong> = MAKERS (beslissen hoe en bouwen)</li>
+                                <li>🤝 <strong>Duidelijke rollen</strong> = beter samenwerken!</li>
+                            </ul>
+                        </div>
+
+                        <div class="highlight-box success" style="margin-top: 1.5rem;">
+                            <div class="highlight-icon">🚀</div>
+                            <div class="highlight-content">
+                                <h4>Jouw Progressie Tot Nu Toe</h4>
+                                <table style="width: 100%; margin-top: 0.75rem;">
+                                    <tr style="border-bottom: 1px solid rgba(255,255,255,0.1);">
+                                        <td style="padding: 0.5rem; font-weight: 600;">Les 1</td>
+                                        <td style="padding: 0.5rem;">3 Pilaren</td>
+                                        <td style="padding: 0.5rem;">→ Iteratief werken 🎵</td>
+                                    </tr>
+                                    <tr style="background: rgba(139, 92, 246, 0.2);">
+                                        <td style="padding: 0.5rem; font-weight: 600;">Les 2</td>
+                                        <td style="padding: 0.5rem;">3 Rollen</td>
+                                        <td style="padding: 0.5rem;">→ App ontwerpen 📱</td>
+                                    </tr>
+                                </table>
+                                <p style="margin-top: 1rem; font-weight: 600;">Van muziek maken naar app ontwikkelen! Zie je hoe je groeit? 🌱→🌳</p>
+                            </div>
+                        </div>
+
+                        <div class="activity-box" style="margin-top: 1.5rem;">
+                            <h4>📝 Snelle Quiz: Wie doet wat?</h4>
+                            <p>Check begrip (steek je hand op!):</p>
+                            <ol>
+                                <li>"Wie beslist welke features in de app komen?" → <strong>Product Owner!</strong> 🎯</li>
+                                <li>"Wie helpt als het team ruzie heeft?" → <strong>Scrum Master!</strong> 🛡️</li>
+                                <li>"Wie tekent de app schermen?" → <strong>Team!</strong> ⚙️</li>
+                                <li>"Wie zegt HOE de features gemaakt moeten worden?" → <strong>Team beslist zelf!</strong> 💪</li>
+                                <li>"Wie beschermt het team tegen afleidingen?" → <strong>Scrum Master!</strong> 🛡️</li>
+                            </ol>
+                        </div>
+
+                        <div class="content-block" style="margin-top: 1.5rem;">
+                            <h3>👀 Preview Les 3</h3>
+                            <blockquote>
+                                "Nu we de <strong>rollen</strong> kennen, gaan we volgende keer kijken naar het 
+                                <strong>ritme van Scrum</strong> - de 5 Events!
+                                <br><br>
+                                We gaan een complete mini-sprint draaien en features bouwen voor jullie Playlist App: 
+                                Shuffle, Likes en Share! Je ervaart hoe Planning, Daily Scrum, Review en Retrospective werken.
+                                <br><br>
+                                Het wordt hands-on en leuk! 🎵⚙️"
+                            </blockquote>
+                        </div>
+
+                        <div class="info-box info-success" style="margin-top: 1.5rem;">
+                            <p><strong>✅ Huiswerk (optioneel):</strong></p>
+                            <p>Denk na: Welke rol past het best bij jou? Product Owner, Scrum Master of Developer? Waarom? 
+                            We wisselen volgende les van rol zodat iedereen alles probeert!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="lesson-navigation-bottom">
+                <a href="les1.html" class="nav-button secondary">
+                    <span>←</span> Les 1: Wat is Scrum?
+                </a>
+                <a href="les3.html" class="nav-button primary">
+                    Les 3: Scrum Events <span>→</span>
+                </a>
+            </div>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <span class="logo-icon">🚀</span>
+                <span class="logo-text">Scrum Academy</span>
+            </div>
+            <p class="footer-text">Gemaakt voor eerstejaars studenten. Veel succes met leren! 💪</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="lesson-script.js"></script>
+</body>
+</html>

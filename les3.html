@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Les 3: Scrum Events - Scrum Academy</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="lesson-style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body data-lesson-id="les3">
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon">🚀</span>
+                <span class="logo-text">Scrum Academy</span>
+            </div>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="index.html#lessen" class="nav-link active">Lessen</a>
+                <a href="index.html#over" class="nav-link">Over</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <section class="lesson-header">
+        <div class="lesson-header-content">
+            <div class="breadcrumbs">
+                <a href="index.html">Home</a>
+                <span class="breadcrumb-separator">›</span>
+                <a href="index.html#lessen">Lessen</a>
+                <span class="breadcrumb-separator">›</span>
+                <span class="breadcrumb-current">Les 3</span>
+            </div>
+            <div class="lesson-header-main">
+                <div class="lesson-header-left">
+                    <div class="lesson-badge">Les 3 van 6</div>
+                    <h1 class="lesson-header-title">Scrum Events</h1>
+                    <p class="lesson-header-description">
+                        Het ritme van Scrum: Sprint Planning, Daily Scrum, Review en Retrospective. 
+                        Bouw features voor je Playlist App! 🎵
+                    </p>
+                    <div class="lesson-meta-large">
+                        <div class="meta-item">
+                            <span class="meta-icon">⏱️</span>
+                            <div class="meta-content">
+                                <div class="meta-label">Duur</div>
+                                <div class="meta-value">65 minuten</div>
+                            </div>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-icon">📊</span>
+                            <div class="meta-content">
+                                <div class="meta-label">Niveau</div>
+                                <div class="meta-value">Gemiddeld</div>
+                            </div>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-icon">🎯</span>
+                            <div class="meta-content">
+                                <div class="meta-label">Type</div>
+                                <div class="meta-value">Sprint Simulatie</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lesson-header-visual">
+                    <div class="lesson-icon-large">📅</div>
+                </div>
+            </div>
+            <div class="lesson-progress">
+                <a href="les2.html" class="lesson-nav-btn">
+                    <span class="nav-arrow">←</span>
+                    <span class="nav-text">Vorige Les</span>
+                </a>
+                <div class="progress-dots">
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+                <a href="les4.html" class="lesson-nav-btn">
+                    <span class="nav-text">Volgende Les</span>
+                    <span class="nav-arrow">→</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <div class="lesson-container">
+        <aside class="lesson-sidebar">
+            <div class="sidebar-sticky">
+                <h3 class="sidebar-title">In deze les</h3>
+
+                <!-- 4 Gouden Groepsregels -->
+                <div class="sidebar-card" style="background: rgba(139, 92, 246, 0.1); border: 2px solid var(--primary); margin-bottom: 1.5rem;">
+                    <h4 style="color: var(--primary); margin-bottom: 1rem;">📜 4 Gouden Regels</h4>
+                    <div style="display: flex; flex-direction: column; gap: 0.5rem; font-size: 0.875rem;">
+                        <div>📱 <strong>Telefoons weg</strong></div>
+                        <div>🎧 <strong>Iedereen doet mee</strong></div>
+                        <div>🤝 <strong>Respecteer elkaar</strong></div>
+                        <div>⏰ <strong>Let op de tijd</strong></div>
+                    </div>
+                </div>
+
+            </div>
+        </aside>
+
+        <main class="lesson-content">
+            <div class="accordion-controls">
+                <button id="expandAll" class="accordion-control-btn">📂 Alles Openen</button>
+                <button id="collapseAll" class="accordion-control-btn">📁 Alles Sluiten</button>
+            </div>
+
+            <div class="accordion-section">
+                <div class="accordion-header">
+                    <div class="accordion-header-left">
+                        <div class="accordion-number">1</div>
+                        <div class="accordion-title-wrapper">
+                            <h2 class="accordion-title">🎯 Leerdoelen</h2>
+                            <div class="accordion-subtitle">
+                                <span>⏱️ 2 min</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-icon">▼</div>
+                </div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="info-box info-primary">
+                            <p class="info-title">Na deze les kan je:</p>
+                            <ul class="checklist">
+                                <li>✅ De 5 Scrum Events (Sprint, Planning, Daily, Review, Retro) benoemen en uitleggen wat ze doen</li>
+                                <li>✅ Snappen waarom elk Event een tijdslimiet heeft (timeboxing) en dit gebruiken</li>
+                                <li>✅ Een mini-sprint draaien en zelf features maken (zoals Shuffle, Likes, Share)</li>
+                                <li>✅ Ervaren hoe het ritme van Events helpt om beter te werken als team</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-section">
+                <div class="accordion-header">
+                    <div class="accordion-header-left">
+                        <div class="accordion-number">2</div>
+                        <div class="accordion-title-wrapper">
+                            <h2 class="accordion-title">👋 Opening</h2>
+                            <div class="accordion-subtitle">
+                                <span>⏱️ 5 min</span> • <span>💬 Het Ritme</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-icon">▼</div>
+                </div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="highlight-box success">
+                            <div class="highlight-icon">🔗</div>
+                            <div class="highlight-content">
+                                <h4>De Journey Tot Nu Toe</h4>
+                                <p><strong>Les 1:</strong> Playlists maken (content) 🎵</p>
+                                <p><strong>Les 2:</strong> App ontwerpen (visual design) 📱</p>
+                                <p style="margin-top: 0.5rem; font-weight: 600; color: var(--primary);">
+                                    <strong>Les 3:</strong> Features bouwen! ⚙️
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="content-block" style="margin-top: 1.5rem;">
+                            <h3>🔗 Terugblik Les 2</h3>
+                            <p><strong>Snelle check - steek je hand op:</strong></p>
+                            <ul>
+                                <li>"Wie herinnert zich nog welke schermen jullie tekenden?" → Home, Playlist maken, Delen</li>
+                                <li>"Welke rol had de meeste invloed op WAT er in kwam?" → Product Owner! 🎯</li>
+                                <li>"Wie hielp het team georganiseerd blijven?" → Scrum Master! 🛡️</li>
+                            </ul>
+                            <p style="margin-top: 1rem;"><strong>"Jullie app design is klaar. Nu gaan we het BOUWEN!"</strong> 💪</p>
+                        </div>
+
+                        <div class="content-block">
+                            <h3>Energie-opener: Stand Up Game</h3>
+                            <p>Iedereen staat op. Ga zitten als...</p>
+                            <ul>
+                                <li>"Je in Les 1 een playlist hebt gemaakt" → Iedereen zit!</li>
+                                <li>"Je in Les 2 een app hebt ontworpen" → Iedereen zit!</li>
+                                <li>"Je vandaag features gaat bouwen" → Blijven staan, dat gaan we doen! 🚀</li>
+                            </ul>
+                        </div>
+
+                        <div class="content-block">
+                            <h3>Intro: Het Ritme van Scrum</h3>
+                            <blockquote>
+                                "Scrum werkt in <strong>Sprints</strong> - korte werkperiodes met een vast ritme. 
+                                <br><br>
+                                Net zoals jullie schoolweek een ritme heeft (maandag start, vrijdag toets), 
+                                heeft een Sprint vaste momenten die we <strong>Events</strong> noemen.
+                                <br><br>
+                                Vandaag draaien we 3 mini-sprints waarin jullie verschillende features voor de 
+                                Playlist App gaan bouwen. Je ervaart alle 5 Events!"
+                            </blockquote>
+                        </div>
+
+                        <div class="info-box info-primary" style="margin-top: 1.5rem;">
+                            <p><strong>💡 Wat gaan we bouwen vandaag?</strong></p>
+                            <ul>
+                                <li><strong>Sprint 1:</strong> Shuffle feature 🔀</li>
+                                <li><strong>Sprint 2:</strong> Like/Heart feature ❤️</li>
+                                <li><strong>Sprint 3:</strong> Share feature 📤</li>
+                            </ul>
+                            <p style="margin-top: 0.5rem;">Van ontwerp → naar functionaliteit! 🎯</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-section">
+                <div class="accordion-header">
+                    <div class="accordion-header-left">
+                        <div class="accordion-number">3</div>
+                        <div class="accordion-title-wrapper">
+                            <h2 class="accordion-title">📚 De 5 Scrum Events</h2>
+                            <div class="accordion-subtitle">
+                                <span>⏱️ 20 min</span> • <span>🔄 Sprint Timeline</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-icon">▼</div>
+                </div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="highlight-box primary">
+                            <div class="highlight-icon">🔄</div>
+                            <div class="highlight-content">
+                                <h4>Sprint = De Container</h4>
+                                <p>Een Sprint is een tijdbox van <strong>1-4 weken</strong> waarin alle andere events plaatsvinden.</p>
+                            </div>
+                        </div>
+                        <div class="pillars-grid">
+                            <div class="pillar-card">
+                                <div class="pillar-number">1</div>
+                                <div class="pillar-icon">🔄</div>
+                                <h3>De Sprint</h3>
+                                <p class="pillar-definition">Container (1-4 weken)</p>
+                                <div class="pillar-example">
+                                    <strong>Wat gebeurt er?</strong>
+                                    <ul>
+                                        <li>Team werkt aan Sprint Goal</li>
+                                        <li>Lengte is vast</li>
+                                        <li>Alle andere events vinden plaats</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="pillar-card">
+                                <div class="pillar-number">2</div>
+                                <div class="pillar-icon">📋</div>
+                                <h3>Sprint Planning</h3>
+                                <p class="pillar-definition">"Wat gaan we doen?"</p>
+                                <div class="pillar-example">
+                                    <strong>Wat gebeurt er?</strong>
+                                    <ul>
+                                        <li>Team kiest items</li>
+                                        <li>Bepaal Sprint Goal</li>
+                                        <li>Maak een plan</li>
+                                        <li>Max 8 uur (4 weken sprint)</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="pillar-card">
+                                <div class="pillar-number">3</div>
+                                <div class="pillar-icon">☀️</div>
+                                <h3>Daily Scrum</h3>
+                                <p class="pillar-definition">Elke dag 15 min</p>
+                                <div class="pillar-example">
+                                    <strong>3 Vragen:</strong>
+                                    <ol>
+                                        <li>Wat heb ik gisteren gedaan?</li>
+                                        <li>Wat ga ik vandaag doen?</li>
+                                        <li>Loop ik ergens tegenaan?</li>
+                                    </ol>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="pillars-grid" style="margin-top: 1rem;">
+                            <div class="pillar-card">
+                                <div class="pillar-number">4</div>
+                                <div class="pillar-icon">🎬</div>
+                                <h3>Sprint Review</h3>
+                                <p class="pillar-definition">SHOW TIME!</p>
+                                <div class="pillar-example">
+                                    <strong>Wat gebeurt er?</strong>
+                                    <ul>
+                                        <li>Team demonstreert</li>
+                                        <li>Stakeholders kijken</li>
+                                        <li>Verzamel feedback</li>
+                                        <li>Informeel!</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="pillar-card">
+                                <div class="pillar-number">5</div>
+                                <div class="pillar-icon">🔍</div>
+                                <h3>Sprint Retrospective</h3>
+                                <p class="pillar-definition">"Hoe beter?"</p>
+                                <div class="pillar-example">
+                                    <strong>Reflecteren op PROCES:</strong>
+                                    <ul>
+                                        <li>Wat ging goed? 🟢</li>
+                                        <li>Wat ging minder? 🔴</li>
+                                        <li>Wat anders doen? 🚀</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. Sprint Simulatie: Playlist Features -->
+            <div class="accordion-section">
+                <div class="accordion-header">
+                    <div class="accordion-header-left">
+                        <div class="accordion-number">4</div>
+                        <div class="accordion-title-wrapper">
+                            <h2 class="accordion-title">🎵 Sprint Simulatie: Playlist Features</h2>
+                            <div class="accordion-subtitle">
+                                <span>⏱️ 30 min</span> • <span>⚙️ Bouw 3 Features!</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-icon">▼</div>
+                </div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="highlight-box success">
+                            <div class="highlight-icon">🚀</div>
+                            <div class="highlight-content">
+                                <h4>Van Design naar Features!</h4>
+                                <p>In Les 2 tekenden jullie de app. Nu gaan jullie de <strong>features</strong> uitwerken! 
+                                Je draait 3 mini-sprints en ervaart alle 5 Scrum Events in actie! ⚙️</p>
+                            </div>
+                        </div>
+
+                        <div class="content-block" style="margin-top: 1.5rem;">
+                            <h3>📋 Voorbereiding (3 min)</h3>
+                            <div class="steps-list">
+                                <div class="step">
+                                    <div class="step-number">1</div>
+                                    <div class="step-content">
+                                        <h4>Groepsindeling</h4>
+                                        <p>Groepen van 4, <strong>wissel van rol ten opzichte van Les 2!</strong></p>
+                                        <p class="step-note">💡 Had je Product Owner? Wordt nu Scrum Master of Developer. Zo ervaar je alles!</p>
+                                    </div>
+                                </div>
+                                <div class="step">
+                                    <div class="step-number">2</div>
+                                    <div class="step-content">
+                                        <h4>Materiaal</h4>
+                                        <p>Per groep: A4 papier, stiften, post-its, jullie app ontwerp uit Les 2 (optioneel)</p>
+                                    </div>
+                                </div>
+                                <div class="step">
+                                    <div class="step-number">3</div>
+                                    <div class="step-content">
+                                        <h4>Features te bouwen</h4>
+                                        <p>Elke groep bouwt dezelfde 3 features in 3 sprints:</p>
+                                        <ul>
+                                            <li>🔀 <strong>Sprint 1:</strong> Shuffle feature</li>
+                                            <li>❤️ <strong>Sprint 2:</strong> Like feature</li>
+                                            <li>📤 <strong>Sprint 3:</strong> Share feature</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="info-box info-primary" style="margin-top: 1.5rem;">
+                            <p><strong>📊 Wat is een "feature bouwen"?</strong></p>
+                            <p>Je maakt een schets die toont:</p>
+                            <ul style="margin-top: 0.5rem;">
+                                <li>🎨 <strong>Hoe ziet het eruit?</strong> (knop, icoon, positie op scherm)</li>
+                                <li>⚙️ <strong>Wat doet het?</strong> (wat gebeurt er als je klikt?)</li>
+                                <li>✅ <strong>Wanneer is het "Done"?</strong> (werkt het zoals bedoeld?)</li>
+                            </ul>
+                            <p style="margin-top: 0.5rem;">Je tekent, annoteert en legt uit. Net als echte developers! 💪</p>
+                        </div>
+
+                        <div class="info-box info-warning" style="margin: 1.5rem 0;">
+                            <p><strong>⚠️ Kun je niet in een groep werken?</strong></p>
+                            <p>Geen probleem! Je draait de mini-sprints solo:</p>
+                            
+                            <div style="margin-top: 1rem;">
+                                <strong>🚀 Elke Mini-Sprint (10 min) doe je dit:</strong>
+                                
+                                <div style="margin-left: 1rem; margin-top: 0.5rem;">
+                                    <p><strong>1. Sprint Planning (1 min):</strong> Schrijf wat je gaat maken</p>
+                                    <p><strong>2. Development (4 min):</strong> Teken de feature</p>
+                                    <p><strong>3. Daily Scrum (30 sec - STAAND!):</strong> Zeg hardop wat je deed/gaat doen</p>
+                                    <p><strong>4. Development (2:30 min):</strong> Maak af</p>
+                                    <p><strong>5. Sprint Review (1 min):</strong> Vraag 1 klasgenoot om 30 sec te kijken</p>
+                                    <p><strong>6. Retrospective (1 min):</strong> Schrijf: "Wat ging goed? Wat beter?"</p>
+                                </div>
+                            </div>
+
+                            <div style="margin-top: 1rem; padding: 0.75rem; background: rgba(59, 130, 246, 0.1); border-radius: 0.5rem;">
+                                <p><strong>💡 Let op bij Daily Scrum:</strong></p>
+                                <p>Ga echt staan en zeg het hardop tegen jezelf! Dit voelt misschien raar, maar zo ervaar je waarom het Daily kort en krachtig moet zijn.</p>
+                            </div>
+
+                            <p style="margin-top: 1rem;"><strong>💡 Docent check-in:</strong> Na elke sprint (min 10, 20, 30)</p>
+                            <p><strong>Je leert precies hetzelfde:</strong> het ritme van Scrum Events en timeboxing! 💪</p>
+                        </div>
+
+                        <h3 style="margin-top: 2rem;">🔀 SPRINT 1: Shuffle Feature (8 min)</h3>
+                        
+                        <div class="sprint-container">
+                            <div class="sprint-card">
+                                <div class="sprint-header">
+                                    <span class="sprint-badge">Sprint Planning</span>
+                                    <span class="sprint-time">1 min</span>
+                                </div>
+                                <h4>Wat gaan we maken?</h4>
+                                <p><strong>Product Owner legt uit (30 sec):</strong></p>
+                                <blockquote style="margin: 0.5rem 0;">
+                                    "Gebruikers moeten nummers kunnen shufflen. Als je op de shuffle-knop drukt, 
+                                    komen de nummers in willekeurige volgorde. Dit is TOP prioriteit!"
+                                </blockquote>
+                                
+                                <p><strong>Team bespreekt (30 sec):</strong></p>
+                                <ul>
+                                    <li>"Waar komt de knop? Boven de lijst? Onder?"</li>
+                                    <li>"Welk icoon gebruiken? 🔀 of 🔄?"</li>
+                                    <li>"Wat zien gebruikers als het shufflet?"</li>
+                                </ul>
+                            </div>
+
+                            <div class="sprint-card">
+                                <div class="sprint-header">
+                                    <span class="sprint-badge">Sprint Execution</span>
+                                    <span class="sprint-time">4 min</span>
+                                </div>
+                                <h4>Bouwen! (Tekenen & Annoteren)</h4>
+                                
+                                <p><strong>Minuut 1-2: Werken!</strong></p>
+                                <p>Team tekent shuffle feature:</p>
+                                <ul>
+                                    <li>Teken knop met icoon</li>
+                                    <li>Schrijf erbij wat er gebeurt bij klik</li>
+                                    <li>Teken animatie/feedback (optioneel)</li>
+                                </ul>
+
+                                <p style="margin-top: 1rem;"><strong>Minuut 2: Daily Scrum (staand! 30 sec)</strong></p>
+                                <p>Scrum Master vraagt iedereen:</p>
+                                <ul>
+                                    <li>"Wat ben je aan het doen?" (5 sec per persoon!)</li>
+                                    <li>"Lukt het?" → Hulp nodig? Snel bespreken!</li>
+                                </ul>
+
+                                <p style="margin-top: 1rem;"><strong>Minuut 3-4: Final push!</strong></p>
+                                <p>Maak af, voeg labels toe, check of het duidelijk is</p>
+                                
+                                <div class="sprint-observe">
+                                    <strong>👀 Scrum Master let op:</strong> Werkt iedereen mee? Is de tijd goed besteed?
+                                </div>
+                            </div>
+
+                            <div class="sprint-card">
+                                <div class="sprint-header">
+                                    <span class="sprint-badge">Sprint Review</span>
+                                    <span class="sprint-time">2 min</span>
+                                </div>
+                                <h4>Tonen wat we maakten!</h4>
+                                
+                                <p><strong>Demo (1 min):</strong></p>
+                                <p>Laat jullie shuffle feature zien aan 1 andere groep (of hele klas)</p>
+                                <ul>
+                                    <li>Leg uit: "Als je hier klikt, dan..."</li>
+                                    <li>Toon: "Kijk, zo ziet het eruit"</li>
+                                </ul>
+
+                                <p><strong>Feedback krijgen (1 min):</strong></p>
+                                <p>Andere groep/klas geeft feedback:</p>
+                                <ul>
+                                    <li>👍 "Dit is duidelijk!"</li>
+                                    <li>❓ "Hoe werkt...?"</li>
+                                    <li>💡 "Misschien ook...?"</li>
+                                </ul>
+                            </div>
+
+                            <div class="sprint-card">
+                                <div class="sprint-header">
+                                    <span class="sprint-badge">Sprint Retrospective</span>
+                                    <span class="sprint-time">1 min</span>
+                                </div>
+                                <h4>Hoe kunnen we beter?</h4>
+                                
+                                <p><strong>Kort bespreken:</strong></p>
+                                <ul>
+                                    <li>🟢 <strong>Wat ging goed?</strong> "We verdeelden taken snel!"</li>
+                                    <li>🔴 <strong>Wat kan beter?</strong> "Tijd ging te snel!"</li>
+                                    <li>🚀 <strong>Volgende sprint anders:</strong> "Sneller starten!"</li>
+                                </ul>
+
+                                <div class="sprint-tip">
+                                    💡 <strong>Belangrijk:</strong> Neem dit mee naar Sprint 2!
+                                </div>
+                            </div>
+                        </div>
+
+                        <h3 style="margin-top: 2rem;">❤️ SPRINT 2: Like Feature (8 min)</h3>
+                        <p style="margin-bottom: 1rem;"><strong>Zelfde structuur, nieuwe feature!</strong> Je hebt nu routine, gaat het sneller? 🚀</p>
+
+                        <div class="sprint-container">
+                            <div class="sprint-card">
+                                <div class="sprint-header">
+                                    <span class="sprint-badge">Sprint Planning</span>
+                                    <span class="sprint-time">1 min</span>
+                                </div>
+                                <h4>Wat gaan we maken?</h4>
+                                <p><strong>Product Owner briefing:</strong></p>
+                                <blockquote>
+                                    "Gebruikers moeten nummers kunnen 'liken' met een hartje. De populairste nummers 
+                                    komen bovenaan. Zichtbaar hoeveel likes elk nummer heeft!"
+                                </blockquote>
+                                <p><strong>Team bespreekt:</strong> Waar komt hartje? Hoe toon je aantal likes? Animatie?</p>
+                            </div>
+
+                            <div class="sprint-card">
+                                <div class="sprint-header">
+                                    <span class="sprint-badge">Sprint Execution</span>
+                                    <span class="sprint-time">4 min</span>
+                                </div>
+                                <h4>Bouwen!</h4>
+                                <p><strong>Structuur:</strong> 2 min werken → 30 sec Daily → 1.5 min werken</p>
+                                <p><strong>Teken:</strong> Hartje-knop, like teller, wat gebeurt bij klik</p>
+                                <p><strong>Pas toe wat je leerde in Retro Sprint 1!</strong> Sneller? Beter verdelen?</p>
+                            </div>
+
+                            <div class="sprint-card">
+                                <div class="sprint-header">
+                                    <span class="sprint-badge">Sprint Review</span>
+                                    <span class="sprint-time">2 min</span>
+                                </div>
+                                <h4>Demo & Feedback</h4>
+                                <p>Wissel met een andere groep dan Sprint 1. Verse ogen = betere feedback!</p>
+                            </div>
+
+                            <div class="sprint-card">
+                                <div class="sprint-header">
+                                    <span class="sprint-badge">Sprint Retrospective</span>
+                                    <span class="sprint-time">1 min</span>
+                                </div>
+                                <h4>Verbeterpunten voor Sprint 3</h4>
+                                <p>Ging het beter dan Sprint 1? Wat neem je mee naar Sprint 3?</p>
+                            </div>
+                        </div>
+
+                        <h3 style="margin-top: 2rem;">📤 SPRINT 3: Share Feature (8 min)</h3>
+                        <p style="margin-bottom: 1rem;"><strong>Laatste sprint! Laat zien wat je geleerd hebt! 💪</strong></p>
+
+                        <div class="sprint-container">
+                            <div class="sprint-card">
+                                <div class="sprint-header">
+                                    <span class="sprint-badge">Sprint Planning</span>
+                                    <span class="sprint-time">1 min</span>
+                                </div>
+                                <h4>Wat gaan we maken?</h4>
+                                <p><strong>Product Owner briefing:</strong></p>
+                                <blockquote>
+                                    "Gebruikers moeten playlists kunnen delen via WhatsApp, Instagram, Snapchat. 
+                                    Een share-knop die een menu opent met social media icons!"
+                                </blockquote>
+                                <p><strong>Team bespreekt:</strong> Welke platforms? Hoe ziet menu eruit? Waar komt share-knop?</p>
+                            </div>
+
+                            <div class="sprint-card">
+                                <div class="sprint-header">
+                                    <span class="sprint-badge">Sprint Execution</span>
+                                    <span class="sprint-time">4 min</span>
+                                </div>
+                                <h4>Laatste feature bouwen!</h4>
+                                <p><strong>Nu ben je pro!</strong> Gebruik alle tips uit Sprint 1 & 2!</p>
+                                <p><strong>Teken:</strong> Share-knop, popup menu, social icons, wat er gedeeld wordt</p>
+                                <p><strong>Extra uitdaging:</strong> Maak het mooiste ontwerp tot nu toe! 🎨</p>
+                            </div>
+
+                            <div class="sprint-card">
+                                <div class="sprint-header">
+                                    <span class="sprint-badge">Sprint Review</span>
+                                    <span class="sprint-time">2 min</span>
+                                </div>
+                                <h4>Finale Demo!</h4>
+                                <p>Presenteer je beste work! Is dit je beste feature? Waarom?</p>
+                            </div>
+
+                            <div class="sprint-card featured">
+                                <div class="sprint-header">
+                                    <span class="sprint-badge">Sprint Retrospective</span>
+                                    <span class="sprint-time">1 min</span>
+                                </div>
+                                <h4>Hele sessie reflectie</h4>
+                                <p><strong>Kijk terug naar alle 3 sprints:</strong></p>
+                                <ul>
+                                    <li>"Welke sprint ging het best? Waarom?"</li>
+                                    <li>"Werd je beter per sprint?"</li>
+                                    <li>"Wat is het voordeel van dit ritme?"</li>
+                                </ul>
+                                <p style="margin-top: 0.5rem; font-weight: 600;">Dit is Scrum in actie! 🔄</p>
+                            </div>
+                        </div>
+
+                        <div class="content-block" style="margin-top: 2rem;">
+                            <h3>💭 Klassikale Reflectie (3 min)</h3>
+                            
+                            <div class="three-two-one">
+                                <div class="tto-item">
+                                    <span class="tto-number">?</span>
+                                    <span class="tto-text"><strong>Vraag:</strong> "Welke groep heeft de beste shuffle feature?" → Laat zien!</span>
+                                </div>
+                                <div class="tto-item">
+                                    <span class="tto-number">?</span>
+                                    <span class="tto-text"><strong>Vraag:</strong> "Zag je vooruitgang per sprint?" → Voorbeelden!</span>
+                                </div>
+                                <div class="tto-item">
+                                    <span class="tto-number">?</span>
+                                    <span class="tto-text"><strong>Vraag:</strong> "Wat is het nut van Daily Scrum?" → Check-in moment!</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="highlight-box success" style="margin-top: 1.5rem;">
+                            <div class="highlight-icon">🎯</div>
+                            <div class="highlight-content">
+                                <h4>Wat heb je net ervaren?</h4>
+                                <ul style="margin-top: 0.5rem;">
+                                    <li><strong>Sprint Planning</strong> → WAT gaan we maken?</li>
+                                    <li><strong>Daily Scrum</strong> → Hoe gaat het? (korte check-in)</li>
+                                    <li><strong>Sprint Review</strong> → TONEN wat we maakten</li>
+                                    <li><strong>Sprint Retrospective</strong> → HOE kunnen we beter?</li>
+                                    <li><strong>Het ritme</strong> → Steeds opnieuw = steeds beter! 🔄</li>
+                                </ul>
+                                <p style="margin-top: 1rem; font-weight: 600;">
+                                    3 sprints = 3 features = jullie app groeit! Van ontwerp naar functionaliteit! 🚀
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-section">
+                <div class="accordion-header">
+                    <div class="accordion-header-left">
+                        <div class="accordion-number">5</div>
+                        <div class="accordion-title-wrapper">
+                            <h2 class="accordion-title">⏰ Timeboxing</h2>
+                            <div class="accordion-subtitle">
+                                <span>⏱️ 5 min</span> • <span>📊 Vaste Tijden</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-icon">▼</div>
+                </div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="content-block">
+                            <h3>Waarom Timeboxing?</h3>
+                            <ul>
+                                <li><strong>Focus:</strong> Mensen blijven bij de zaak</li>
+                                <li><strong>Respect:</strong> Iedereen weet: max X tijd</li>
+                                <li><strong>Efficiëntie:</strong> To the point</li>
+                                <li><strong>Ritme:</strong> Voorspelbaar</li>
+                            </ul>
+                        </div>
+                        <div class="highlight-box warning">
+                            <div class="highlight-icon">⏰</div>
+                            <div class="highlight-content">
+                                <h4>Scrum Master = Tijd Bewaker</h4>
+                                <p>Scrum Master let erop dat events niet uitlopen!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-section">
+                <div class="accordion-header">
+                    <div class="accordion-header-left">
+                        <div class="accordion-number">6</div>
+                        <div class="accordion-title-wrapper">
+                            <h2 class="accordion-title">🎯 Afsluiting</h2>
+                            <div class="accordion-subtitle">
+                                <span>⏱️ 5 min</span> • <span>📝 Samenvatting</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-icon">▼</div>
+                </div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="content-block">
+                            <h3>Wat heb je geleerd?</h3>
+                            <ul>
+                                <li>🔄 <strong>Sprint</strong> = Container met vast ritme (1-4 weken)</li>
+                                <li>📋 <strong>Sprint Planning</strong> = Wat gaan we maken?</li>
+                                <li>☀️ <strong>Daily Scrum</strong> = Dagelijkse check (15 min, staand!)</li>
+                                <li>🎬 <strong>Sprint Review</strong> = Demo! Tonen wat we maakten</li>
+                                <li>🔍 <strong>Sprint Retrospective</strong> = Hoe kunnen we beter?</li>
+                                <li>⏰ <strong>Timeboxing</strong> = Alle events hebben vaste tijd!</li>
+                                <li>🔁 <strong>Het ritme</strong> = Herhalend proces = continue verbetering!</li>
+                            </ul>
+                        </div>
+
+                        <div class="highlight-box success" style="margin-top: 1.5rem;">
+                            <div class="highlight-icon">🚀</div>
+                            <div class="highlight-content">
+                                <h4>Jouw Playlist App Progressie</h4>
+                                <table style="width: 100%; margin-top: 0.75rem;">
+                                    <tr style="border-bottom: 1px solid rgba(255,255,255,0.1);">
+                                        <td style="padding: 0.5rem; font-weight: 600;">Les 1</td>
+                                        <td style="padding: 0.5rem;">Playlist maken</td>
+                                        <td style="padding: 0.5rem;">→ Content 🎵</td>
+                                    </tr>
+                                    <tr style="border-bottom: 1px solid rgba(255,255,255,0.1);">
+                                        <td style="padding: 0.5rem; font-weight: 600;">Les 2</td>
+                                        <td style="padding: 0.5rem;">App ontwerpen</td>
+                                        <td style="padding: 0.5rem;">→ Visual design 📱</td>
+                                    </tr>
+                                    <tr style="background: rgba(139, 92, 246, 0.2);">
+                                        <td style="padding: 0.5rem; font-weight: 600;">Les 3</td>
+                                        <td style="padding: 0.5rem;">Features bouwen</td>
+                                        <td style="padding: 0.5rem;">→ Functionaliteit ⚙️</td>
+                                    </tr>
+                                </table>
+                                <p style="margin-top: 1rem; font-weight: 600;">
+                                    Van idee → ontwerp → werkende features! Zie je het? 🌱→🌳
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="activity-box" style="margin-top: 1.5rem;">
+                            <h4>📝 Snelle Check: Welk Event?</h4>
+                            <p>Welk Event past bij deze situaties? (steek hand op!)</p>
+                            <ol>
+                                <li>"We besluiten welke features we deze week maken" → <strong>Sprint Planning!</strong></li>
+                                <li>"Kort staand overleg: Hoe gaat het?" → <strong>Daily Scrum!</strong></li>
+                                <li>"We laten zien wat we gemaakt hebben" → <strong>Sprint Review!</strong></li>
+                                <li>"We bespreken hoe we beter kunnen samenwerken" → <strong>Sprint Retrospective!</strong></li>
+                                <li>"Alle events samen in een vaste periode" → <strong>Sprint!</strong></li>
+                            </ol>
+                        </div>
+
+                        <div class="info-box info-success" style="margin-top: 1.5rem;">
+                            <p><strong>💪 Jullie hebben nu 3 features gebouwd!</strong></p>
+                            <p>Shuffle 🔀, Likes ❤️, Share 📤 - je Playlist App groeit!</p>
+                            <p style="margin-top: 0.5rem;">Maar... hoe houd je bij wat je nog moet bouwen? 
+                            Hoe prioriteer je? Hoe weet je dat iets "Done" is?</p>
+                            <p style="margin-top: 0.5rem;"><strong>→ Daar gaan we het volgende les over hebben! 📋</strong></p>
+                        </div>
+
+                        <div class="content-block" style="margin-top: 1.5rem;">
+                            <h3>👀 Preview Les 4</h3>
+                            <p>Vertel enthousiast:</p>
+                            <blockquote>
+                                "Volgende keer gaan we kijken naar de <strong>Scrum Artifacts</strong> - 
+                                de concrete 'dingen' in Scrum!
+                                <br><br>
+                                We maken een <strong>Product Backlog</strong> voor jullie Playlist App: 
+                                een lijst met ALLE features die je ooit wilt hebben. Dan leer je prioriteren: 
+                                wat EERST, wat LATER?
+                                <br><br>
+                                Je leert ook wat een <strong>Sprint Backlog</strong> is en wanneer een feature 
+                                echt 'Done' is met de <strong>Definition of Done</strong>!
+                                <br><br>
+                                Van features bouwen → naar features beheren! 📋"
+                            </blockquote>
+                        </div>
+
+                        <div class="info-box info-primary" style="margin-top: 1.5rem;">
+                            <p><strong>✅ Huiswerk (optioneel):</strong></p>
+                            <p>Bedenk 3 nieuwe features die je in de Playlist App zou willen. Breng ze mee naar Les 4 
+                            - we gaan ze toevoegen aan de Product Backlog!</p>
+                            <p style="margin-top: 0.5rem;">💡 Denk groot: Spotify koppelen? AI aanbevelingen? Live lyrics? Alles mag!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="lesson-navigation-bottom">
+                <a href="les2.html" class="nav-button secondary">
+                    <span>←</span> Les 2: Scrum Rollen
+                </a>
+                <a href="les4.html" class="nav-button primary">
+                    Les 4: Scrum Artifacts <span>→</span>
+                </a>
+            </div>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <span class="logo-icon">🚀</span>
+                <span class="logo-text">Scrum Academy</span>
+            </div>
+            <p class="footer-text">Gemaakt voor eerstejaars studenten. Veel succes met leren! 💪</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="lesson-script.js"></script>
+</body>
+</html>

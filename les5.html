@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Les 5: User Stories - Scrum Academy</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="lesson-style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body data-lesson-id="les5">
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon">🚀</span>
+                <span class="logo-text">Scrum Academy</span>
+            </div>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="index.html#lessen" class="nav-link active">Lessen</a>
+                <a href="index.html#over" class="nav-link">Over</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <section class="lesson-header">
+        <div class="lesson-header-content">
+            <div class="breadcrumbs">
+                <a href="index.html">Home</a>
+                <span class="breadcrumb-separator">›</span>
+                <a href="index.html#lessen">Lessen</a>
+                <span class="breadcrumb-separator">›</span>
+                <span class="breadcrumb-current">Les 5</span>
+            </div>
+            <div class="lesson-header-main">
+                <div class="lesson-header-left">
+                    <div class="lesson-badge">Les 5 van 6</div>
+                    <h1 class="lesson-header-title">User Stories</h1>
+                    <p class="lesson-header-description">
+                        Leer User Stories schrijven met het "Als een... Wil ik... Zodat..." format. 
+                        Schrijf stories voor je Playlist App! ✍️
+                    </p>
+                    <div class="lesson-meta-large">
+                        <div class="meta-item">
+                            <span class="meta-icon">⏱️</span>
+                            <div class="meta-content">
+                                <div class="meta-label">Duur</div>
+                                <div class="meta-value">60 minuten</div>
+                            </div>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-icon">📊</span>
+                            <div class="meta-content">
+                                <div class="meta-label">Niveau</div>
+                                <div class="meta-value">Gemiddeld</div>
+                            </div>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-icon">🎯</span>
+                            <div class="meta-content">
+                                <div class="meta-label">Type</div>
+                                <div class="meta-value">Workshop</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lesson-header-visual">
+                    <div class="lesson-icon-large">✍️</div>
+                </div>
+            </div>
+            <div class="lesson-progress">
+                <a href="les4.html" class="lesson-nav-btn">
+                    <span class="nav-arrow">←</span>
+                    <span class="nav-text">Vorige Les</span>
+                </a>
+                <div class="progress-dots">
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                </div>
+                <a href="les6.html" class="lesson-nav-btn">
+                    <span class="nav-text">Volgende Les</span>
+                    <span class="nav-arrow">→</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <div class="lesson-container">
+        <aside class="lesson-sidebar">
+            <div class="sidebar-sticky">
+                <h3 class="sidebar-title">In deze les</h3>
+
+                <!-- 4 Gouden Groepsregels -->
+                <div class="sidebar-card" style="background: rgba(139, 92, 246, 0.1); border: 2px solid var(--primary); margin-bottom: 1.5rem;">
+                    <h4 style="color: var(--primary); margin-bottom: 1rem;">📜 4 Gouden Regels</h4>
+                    <div style="display: flex; flex-direction: column; gap: 0.5rem; font-size: 0.875rem;">
+                        <div>📱 <strong>Telefoons weg</strong></div>
+                        <div>🎧 <strong>Iedereen doet mee</strong></div>
+                        <div>🤝 <strong>Respecteer elkaar</strong></div>
+                        <div>⏰ <strong>Let op de tijd</strong></div>
+                    </div>
+                </div>
+
+            </div>
+        </aside>
+
+        <main class="lesson-content">
+            <div class="accordion-controls">
+                <button id="expandAll" class="accordion-control-btn">📂 Alles Openen</button>
+                <button id="collapseAll" class="accordion-control-btn">📁 Alles Sluiten</button>
+            </div>
+
+            <div class="accordion-section">
+                <div class="accordion-header">
+                    <div class="accordion-header-left">
+                        <div class="accordion-number">1</div>
+                        <div class="accordion-title-wrapper">
+                            <h2 class="accordion-title">🎯 Leerdoelen</h2>
+                            <div class="accordion-subtitle">
+                                <span>⏱️ 2 min</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-icon">▼</div>
+                </div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="info-box info-primary">
+                            <p class="info-title">Na deze les kan je:</p>
+                            <ul class="checklist">
+                                <li>✅ Een goede User Story schrijven volgens het format (Als een... wil ik... zodat...)</li>
+                                <li>✅ Acceptatiecriteria maken: een checklist wanneer een story klaar is</li>
+                                <li>✅ Story Points inschatten: hoe moeilijk is iets om te maken?</li>
+                                <li>✅ Het verschil zien tussen goede en slechte User Stories</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-section">
+                <div class="accordion-header">
+                    <div class="accordion-header-left">
+                        <div class="accordion-number">2</div>
+                        <div class="accordion-title-wrapper">
+                            <h2 class="accordion-title">👋 Opening</h2>
+                            <div class="accordion-subtitle">
+                                <span>⏱️ 5 min</span> • <span>💬 Het WAAROM</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-icon">▼</div>
+                </div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="highlight-box success">
+                            <div class="highlight-icon">🔗</div>
+                            <div class="highlight-content">
+                                <h4>De Playlist App Journey</h4>
+                                <p><strong>Les 1:</strong> Playlists maken 🎵</p>
+                                <p><strong>Les 2:</strong> App ontwerpen 📱</p>
+                                <p><strong>Les 3:</strong> Features bouwen ⚙️</p>
+                                <p><strong>Les 4:</strong> Backlog beheren 📋</p>
+                                <p style="margin-top: 0.5rem; font-weight: 600; color: var(--primary);">
+                                    <strong>Les 5:</strong> User Stories schrijven! ✍️
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="content-block" style="margin-top: 1.5rem;">
+                            <h3>🔗 Terugblik Les 4</h3>
+                            <p><strong>Snelle check - steek je hand op:</strong></p>
+                            <ul>
+                                <li>"Hoeveel features hadden jullie in de Product Backlog?" → 15-20+!</li>
+                                <li>"Wat betekent MUST in MoSCoW?" → MOET erin, anders geen product!</li>
+                                <li>"Waarom is Definition of Done belangrijk?" → Geen discussies, duidelijk wanneer klaar!</li>
+                            </ul>
+                            <p style="margin-top: 1rem;"><strong>"Jullie hebben nu een backlog vol features. 
+                            Maar HOE beschrijf je die goed?" 🤔</strong></p>
+                        </div>
+
+                        <div class="content-block">
+                            <h3>Warm-up: Het WAAROM</h3>
+                            <p><strong>Vertel in 1 zin:</strong> "Waarom ben je vandaag naar school gekomen?"</p>
+                            <p><strong>Voorbeelden:</strong></p>
+                            <ul>
+                                <li>"Om mijn diploma te halen, zodat ik later een goede baan kan krijgen"</li>
+                                <li>"Om vrienden te zien, zodat ik niet alleen thuis zit"</li>
+                                <li>"Om te leren, zodat ik slim genoeg word voor de uni"</li>
+                            </ul>
+                            <p style="margin-top: 0.75rem;"><strong>→ Het WAAROM is duidelijk!</strong> 
+                            Je weet niet alleen WAT je doet, maar ook WAAROM!</p>
+                        </div>
+
+                        <div class="content-block">
+                            <h3>Intro: Features met betekenis</h3>
+                            <blockquote>
+                                "Net zoals jij een REDEN hebt om naar school te komen, 
+                                heeft elke feature in de Playlist App een <strong>REDEN</strong>.
+                                <br><br>
+                                <strong>Slecht beschreven feature:</strong>
+                                <br>'Shuffle knop' 
+                                <br>→ Oké... maar waarom? Voor wie?
+                                <br><br>
+                                <strong>Goed beschreven feature (User Story):</strong>
+                                <br>'<strong>Als DJ</strong> wil ik nummers kunnen shufflen 
+                                <strong>zodat</strong> de muziek verrassend blijft en mensen niet weglopen'
+                                <br>→ Nu snap je het! Je weet wie, wat en waarom!
+                                <br><br>
+                                Dat is de kracht van <strong>User Stories</strong> - 
+                                features met betekenis! ✨"
+                            </blockquote>
+                        </div>
+
+                        <div class="info-box info-primary" style="margin-top: 1.5rem;">
+                            <p><strong>💡 Vandaag leer je:</strong></p>
+                            <ul>
+                                <li><strong>User Story format:</strong> Als een [wie]... wil ik [wat]... zodat [waarom]</li>
+                                <li><strong>Acceptatiecriteria:</strong> Hoe weet je dat het goed werkt?</li>
+                                <li><strong>Story Points:</strong> Hoe schat je in hoe moeilijk iets is?</li>
+                                <li><strong>Planning Poker:</strong> Team inschatten samen!</li>
+                            </ul>
+                            <p style="margin-top: 0.5rem;">Van features → naar stories met betekenis! 📖</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-section">
+                <div class="accordion-header">
+                    <div class="accordion-header-left">
+                        <div class="accordion-number">3</div>
+                        <div class="accordion-title-wrapper">
+                            <h2 class="accordion-title">📚 User Stories</h2>
+                            <div class="accordion-subtitle">
+                                <span>⏱️ 15 min</span> • <span>✍️ Als een...Wil ik...Zodat...</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-icon">▼</div>
+                </div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="highlight-box primary">
+                            <div class="highlight-icon">✍️</div>
+                            <div class="highlight-content">
+                                <h4>Wat is een User Story?</h4>
+                                <p>Een wens vanuit het perspectief van de <strong>gebruiker</strong>. Focus op WAAROM!</p>
+                            </div>
+                        </div>
+                        <div class="visual-box">
+                            <h4>📝 Het User Story Format</h4>
+                            <div style="background: var(--bg-card); padding: 2rem; border-radius: 1rem; border: 2px solid var(--primary); margin-top: 1rem;">
+                                <div style="font-size: 1.5rem; font-weight: 700; text-align: center; margin-bottom: 1rem;">
+                                    Als een <span style="color: var(--primary);">[type gebruiker]</span>
+                                </div>
+                                <div style="font-size: 1.5rem; font-weight: 700; text-align: center; margin-bottom: 1rem;">
+                                    Wil ik <span style="color: var(--secondary);">[actie/functie]</span>
+                                </div>
+                                <div style="font-size: 1.5rem; font-weight: 700; text-align: center;">
+                                    Zodat <span style="color: var(--success);">[reden/voordeel]</span>
+                                </div>
+                            </div>
+                        </div>
+                        <h3>✅ Goede voorbeelden</h3>
+                        <div class="rules-grid">
+                            <div class="rule-card" style="border-color: var(--success);">
+                                <div class="rule-icon">📱</div>
+                                <h4>Cijfers App</h4>
+                                <p><strong>Als</strong> student<br>
+                                <strong>Wil ik</strong> pushmeldingen bij nieuwe cijfers<br>
+                                <strong>Zodat</strong> ik meteen weet hoe ik het heb gemaakt</p>
+                            </div>
+                            <div class="rule-card" style="border-color: var(--success);">
+                                <div class="rule-icon">🎮</div>
+                                <h4>Game App</h4>
+                                <p><strong>Als</strong> speler<br>
+                                <strong>Wil ik</strong> vrienden kunnen uitdagen<br>
+                                <strong>Zodat</strong> we samen kunnen gamen</p>
+                            </div>
+                        </div>
+                        <h3>❌ Slechte voorbeelden</h3>
+                        <div class="comparison-grid">
+                            <div class="comparison-card bad">
+                                <div class="comparison-icon">❌</div>
+                                <h4>Te technisch</h4>
+                                <p>"Maak een database met REST API"</p>
+                                <p class="comparison-result">→ Geen gebruiker, geen WAAROM!</p>
+                            </div>
+                            <div class="comparison-card bad">
+                                <div class="comparison-icon">❌</div>
+                                <h4>Te vaag</h4>
+                                <p>"Als gebruiker wil ik een melding"</p>
+                                <p class="comparison-result">→ Wat voor melding? Waarom?</p>
+                            </div>
+                        </div>
+                        <h3>📋 Acceptatiecriteria</h3>
+                        <p>Checklist: Hoe weet je dat een story klaar is?</p>
+                        <p><strong>Voorbeeld:</strong> Pushmelding bij cijfers</p>
+                        <ul>
+                            <li>✅ Student krijgt melding binnen 5 min</li>
+                            <li>✅ Melding toont vak + cijfer</li>
+                            <li>✅ Student kan melding wegklikken</li>
+                            <li>✅ Werkt ook als app gesloten is</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. Workshop: Playlist App User Stories -->
+            <div class="accordion-section">
+                <div class="accordion-header">
+                    <div class="accordion-header-left">
+                        <div class="accordion-number">4</div>
+                        <div class="accordion-title-wrapper">
+                            <h2 class="accordion-title">🎵 Workshop: Playlist App User Stories</h2>
+                            <div class="accordion-subtitle">
+                                <span>⏱️ 30 min</span> • <span>✍️ Stories voor je App!</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-icon">▼</div>
+                </div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="highlight-box success">
+                            <div class="highlight-icon">🚀</div>
+                            <div class="highlight-content">
+                                <h4>Schrijf User Stories voor de Playlist App!</h4>
+                                <p>Je hebt een backlog met features. Nu ga je ze herschrijven als <strong>User Stories</strong> 
+                                vanuit het perspectief van verschillende gebruikers! 🎯</p>
+                            </div>
+                        </div>
+
+                        <div class="info-box info-warning" style="margin: 1.5rem 0;">
+                            <p><strong>⚠️ Kun je niet in een groep werken?</strong></p>
+                            <p>Geen probleem! Je schrijft User Stories solo voor je eigen persona:</p>
+                            
+                            <div style="margin-top: 1rem;">
+                                <strong>👤 Deel 1: Kies Persona (2 min)</strong>
+                                <ul style="margin-top: 0.5rem;">
+                                    <li>Kies 1 persona: DJ, Organisator, Feestganger, of Listener</li>
+                                    <li>Lees de beschrijving goed</li>
+                                </ul>
+                            </div>
+
+                            <div style="margin-top: 1rem;">
+                                <strong>📝 Deel 2: Schrijf Stories (12 min)</strong>
+                                <ul style="margin-top: 0.5rem;">
+                                    <li>Schrijf minimaal 3 User Stories</li>
+                                    <li>Format: "Als een [persona] wil ik [functie] zodat [doel]"</li>
+                                    <li>Check: Heeft het alle 3 delen? Is "zodat" een DOEL?</li>
+                                    <li><strong>Docent check-in (min 10):</strong> "Laat zien en leg uit"</li>
+                                </ul>
+                            </div>
+
+                            <div style="margin-top: 1rem;">
+                                <strong>✅ Deel 3: Acceptatiecriteria (8 min)</strong>
+                                <ul style="margin-top: 0.5rem;">
+                                    <li>Kies je beste story</li>
+                                    <li>Schrijf minimaal 3 criteria: "Wanneer is dit klaar?"</li>
+                                    <li>Maak ze concreet en testbaar!</li>
+                                </ul>
+                            </div>
+
+                            <div style="margin-top: 1rem;">
+                                <strong>🔢 Deel 4: Story Points (10 min)</strong>
+                                <ul style="margin-top: 0.5rem;">
+                                    <li>Schat per story: 1, 3, 5 of 8 punten</li>
+                                    <li>Schrijf op: "Waarom heeft Story A meer punten dan B?"</li>
+                                    <li><strong>Docent check-in (min 25):</strong> "Leg je inschatting uit"</li>
+                                </ul>
+                            </div>
+
+                            <div style="margin-top: 1rem;">
+                                <strong>🔄 Deel 5: Peer Review (5 min)</strong>
+                                <ul style="margin-top: 0.5rem;">
+                                    <li>Vraag 1 klasgenoot om te lezen</li>
+                                    <li>"Hebben ze alle 3 delen? Is het duidelijk?"</li>
+                                </ul>
+                            </div>
+
+                            <p style="margin-top: 1rem;"><strong>💡 Docent check-ins:</strong> Minuut 10 en 25</p>
+                            <p><strong>Je leert precies hetzelfde:</strong> User Stories schrijven volgens het format! 💪</p>
+                        </div>
+
+                        <div class="content-block" style="margin-top: 1.5rem;">
+                            <h3>🎭 Maak kennis met de Gebruikers</h3>
+                            <p>De Playlist App heeft 4 type gebruikers. Elk groepje krijgt er één!</p>
+
+                            <div class="rules-grid">
+                                <div class="rule-card" style="background: rgba(139, 92, 246, 0.1); border-color: var(--primary);">
+                                    <div class="rule-icon">🎧</div>
+                                    <h4>Persona 1: De DJ</h4>
+                                    <p><strong>Naam:</strong> Mike, 22 jaar</p>
+                                    <p><strong>Context:</strong> Draait op feesten, moet crowd happy houden</p>
+                                    <p><strong>Needs:</strong> Snel switchen tussen tracks, crowd lezen, energie hoog houden</p>
+                                    <p style="margin-top: 0.5rem; font-weight: 600;">🎯 Belangrijkste features: Shuffle, queue management, tempo filters</p>
+                                </div>
+                                <div class="rule-card" style="background: rgba(6, 182, 212, 0.1); border-color: var(--secondary);">
+                                    <div class="rule-icon">🎉</div>
+                                    <h4>Persona 2: De Organisator</h4>
+                                    <p><strong>Naam:</strong> Lisa, 18 jaar</p>
+                                    <p><strong>Context:</strong> Organiseert schoolfeesten, wil alles voorbereiden</p>
+                                    <p><strong>Needs:</strong> Playlists maken, input van anderen, delen met team</p>
+                                    <p style="margin-top: 0.5rem; font-weight: 600;">🎯 Belangrijkste features: Collaborative editing, sharing, planning</p>
+                                </div>
+                                <div class="rule-card" style="background: rgba(16, 185, 129, 0.1); border-color: var(--success);">
+                                    <div class="rule-icon">💃</div>
+                                    <h4>Persona 3: De Feestganger</h4>
+                                    <p><strong>Naam:</strong> Sarah, 17 jaar</p>
+                                    <p><strong>Context:</strong> Gaat naar feesten, wil invloed op muziek</p>
+                                    <p><strong>Needs:</strong> Tracks liken, requests doen, zien wat populair is</p>
+                                    <p style="margin-top: 0.5rem; font-weight: 600;">🎯 Belangrijkste features: Likes, comments, song requests, trending</p>
+                                </div>
+                                <div class="rule-card" style="background: rgba(249, 115, 22, 0.1); border-color: #f97316;">
+                                    <div class="rule-icon">🎵</div>
+                                    <h4>Persona 4: De Casual Listener</h4>
+                                    <p><strong>Naam:</strong> Tom, 16 jaar</p>
+                                    <p><strong>Context:</strong> Luistert thuis, tijdens studeren, chillen</p>
+                                    <p><strong>Needs:</strong> Makkelijk muziek vinden, offline luisteren, personalisatie</p>
+                                    <p style="margin-top: 0.5rem; font-weight: 600;">🎯 Belangrijkste features: Search, offline mode, recommendations</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="content-block" style="margin-top: 2rem;">
+                            <h3>📝 Deel 1: User Stories Schrijven (12 min)</h3>
+
+                            <div class="steps-list">
+                                <div class="step">
+                                    <div class="step-number">1</div>
+                                    <div class="step-content">
+                                        <h4>Groepsindeling & Persona's (2 min)</h4>
+                                        <p>Groepen van 3-4, elke groep krijgt 1 persona kaart</p>
+                                        <p class="step-note">💡 Verdeel eerlijk: 2 groepen DJ, 2 Organisator, etc.</p>
+                                    </div>
+                                </div>
+                                <div class="step">
+                                    <div class="step-number">2</div>
+                                    <div class="step-content">
+                                        <h4>Stories Brainstormen (5 min)</h4>
+                                        <p><strong>Schrijf minimaal 3 User Stories voor jullie persona:</strong></p>
+                                        <p>Gebruik het format:</p>
+                                        <div style="background: var(--bg-card); padding: 1rem; border-radius: 0.5rem; border-left: 4px solid var(--primary); margin: 0.75rem 0;">
+                                            <p><strong>Als</strong> [jullie persona naam/type]</p>
+                                            <p><strong>Wil ik</strong> [specifieke functie]</p>
+                                            <p><strong>Zodat</strong> [concrete reden/voordeel]</p>
+                                        </div>
+                                        <p class="step-note">💡 Denk vanuit je persona! Wat hebben ZIJ nodig?</p>
+                                    </div>
+                                </div>
+                                <div class="step">
+                                    <div class="step-number">3</div>
+                                    <div class="step-content">
+                                        <h4>Voorbeelden per Persona (inspiratie)</h4>
+                                        <div style="display: grid; gap: 0.75rem; margin-top: 0.75rem;">
+                                            <div style="background: rgba(139, 92, 246, 0.1); padding: 0.75rem; border-radius: 0.5rem;">
+                                                <strong>🎧 DJ Story:</strong>
+                                                <p style="font-size: 0.9rem; margin-top: 0.25rem;">
+                                                    <strong>Als</strong> DJ <strong>wil ik</strong> de BPM zien van elk nummer 
+                                                    <strong>zodat</strong> ik smooth transitions kan maken zonder energie dip
+                                                </p>
+                                            </div>
+                                            <div style="background: rgba(6, 182, 212, 0.1); padding: 0.75rem; border-radius: 0.5rem;">
+                                                <strong>🎉 Organisator Story:</strong>
+                                                <p style="font-size: 0.9rem; margin-top: 0.25rem;">
+                                                    <strong>Als</strong> organisator <strong>wil ik</strong> 5 vrienden kunnen uitnodigen om samen een playlist te maken 
+                                                    <strong>zodat</strong> iedereen input kan geven en we geen ruzie krijgen
+                                                </p>
+                                            </div>
+                                            <div style="background: rgba(16, 185, 129, 0.1); padding: 0.75rem; border-radius: 0.5rem;">
+                                                <strong>💃 Feestganger Story:</strong>
+                                                <p style="font-size: 0.9rem; margin-top: 0.25rem;">
+                                                    <strong>Als</strong> feestganger <strong>wil ik</strong> tracks kunnen liken 
+                                                    <strong>zodat</strong> de DJ weet welke nummers hot zijn en meer van dat soort draait
+                                                </p>
+                                            </div>
+                                            <div style="background: rgba(249, 115, 22, 0.1); padding: 0.75rem; border-radius: 0.5rem;">
+                                                <strong>🎵 Listener Story:</strong>
+                                                <p style="font-size: 0.9rem; margin-top: 0.25rem;">
+                                                    <strong>Als</strong> luisteraar <strong>wil ik</strong> playlists offline kunnen downloaden 
+                                                    <strong>zodat</strong> ik ook zonder WiFi in de trein muziek heb
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="step">
+                                    <div class="step-number">4</div>
+                                    <div class="step-content">
+                                        <h4>Stories Verfijnen (5 min)</h4>
+                                        <p><strong>Check elke story:</strong></p>
+                                        <ul>
+                                            <li>✅ Is de persona duidelijk? (niet "gebruiker" maar "DJ Mike")</li>
+                                            <li>✅ Is de actie specifiek genoeg? (niet "melding" maar "pushmelding met track naam")</li>
+                                            <li>✅ Is het ZODAT concreet? (niet "handig" maar "zodat ik tijd bespaar")</li>
+                                        </ul>
+                                        <p style="margin-top: 0.5rem;"><strong>Kies je beste story</strong> om verder uit te werken!</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="content-block" style="margin-top: 2rem;">
+                            <h3>✅ Deel 2: Acceptatiecriteria (8 min)</h3>
+                            <p><strong>Voor je beste User Story, schrijf acceptatiecriteria</strong></p>
+
+                            <div class="activity-box">
+                                <h4>Wat zijn Acceptatiecriteria?</h4>
+                                <p>De checklist die bepaalt of de story "Done" is. Specifieke, testbare eisen!</p>
+                            </div>
+
+                            <div class="steps-list" style="margin-top: 1rem;">
+                                <div class="step">
+                                    <div class="step-number">1</div>
+                                    <div class="step-content">
+                                        <h4>Brainstorm Criteria (5 min)</h4>
+                                        <p><strong>Schrijf minimaal 4 criteria voor je story</strong></p>
+                                        <p>Elk criterium begint met ✅ en is testbaar!</p>
+                                        
+                                        <div class="visual-box" style="margin-top: 0.75rem;">
+                                            <h5>💡 Voorbeeld: DJ wil BPM zien</h5>
+                                            <ul style="margin-top: 0.5rem; font-size: 0.9rem;">
+                                                <li>✅ BPM wordt getoond naast elke track (80-200 range)</li>
+                                                <li>✅ BPM update direct als track verandert</li>
+                                                <li>✅ DJ kan filteren op BPM range (bijv. 120-130)</li>
+                                                <li>✅ BPM is accuraat (binnen 2 BPM van werkelijkheid)</li>
+                                                <li>✅ Werkt ook met geüploade tracks (niet alleen Spotify)</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="step">
+                                    <div class="step-number">2</div>
+                                    <div class="step-content">
+                                        <h4>Criteria Checken (3 min)</h4>
+                                        <p><strong>Test jezelf - zijn je criteria:</strong></p>
+                                        <ul>
+                                            <li>❓ <strong>Specifiek?</strong> (niet "snel" maar "binnen 2 seconden")</li>
+                                            <li>❓ <strong>Testbaar?</strong> (kun je checken of het werkt?)</li>
+                                            <li>❓ <strong>Realistisch?</strong> (is het te doen?)</li>
+                                        </ul>
+                                        <p style="margin-top: 0.5rem;">Pas aan waar nodig!</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="content-block" style="margin-top: 2rem;">
+                            <h3>🎲 Deel 3: Story Points Schatten (10 min)</h3>
+                            <p><strong>Hoe moeilijk/groot is je story?</strong></p>
+
+                            <div class="highlight-box primary">
+                                <div class="highlight-icon">📊</div>
+                                <div class="highlight-content">
+                                    <h4>Story Points = Schatting van inspanning</h4>
+                                    <p>Niet "hoeveel uur" maar "hoe complex" (inspanning + onzekerheid + risico)</p>
+                                    <p style="margin-top: 0.5rem;">We gebruiken <strong>Fibonacci:</strong> 1, 2, 3, 5, 8, 13, 21</p>
+                                    <p style="margin-top: 0.25rem; font-size: 0.9rem;">
+                                        (Hoe groter, hoe vager - dat klopt! Grote stories zijn onzekerder!)
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="visual-box" style="margin-top: 1rem;">
+                                <h5>💡 Story Point Referentie voor Playlist App:</h5>
+                                <table style="width: 100%; margin-top: 0.5rem; font-size: 0.9rem;">
+                                    <tr>
+                                        <td style="padding: 0.5rem; font-weight: 600;">1 punt</td>
+                                        <td style="padding: 0.5rem;">Super simpel - "Like button toevoegen"</td>
+                                    </tr>
+                                    <tr style="background: rgba(255,255,255,0.05);">
+                                        <td style="padding: 0.5rem; font-weight: 600;">2 punten</td>
+                                        <td style="padding: 0.5rem;">Klein - "Like teller tonen"</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="padding: 0.5rem; font-weight: 600;">3 punten</td>
+                                        <td style="padding: 0.5rem;">Medium - "Shuffle functie bouwen"</td>
+                                    </tr>
+                                    <tr style="background: rgba(255,255,255,0.05);">
+                                        <td style="padding: 0.5rem; font-weight: 600;">5 punten</td>
+                                        <td style="padding: 0.5rem;">Flink werk - "Offline mode implementeren"</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="padding: 0.5rem; font-weight: 600;">8 punten</td>
+                                        <td style="padding: 0.5rem;">Groot - "Collaborative editing met 5 users"</td>
+                                    </tr>
+                                    <tr style="background: rgba(255,255,255,0.05);">
+                                        <td style="padding: 0.5rem; font-weight: 600;">13 punten</td>
+                                        <td style="padding: 0.5rem;">Enorm - "Spotify API integratie"</td>
+                                    </tr>
+                                </table>
+                            </div>
+
+                            <div class="steps-list" style="margin-top: 1rem;">
+                                <div class="step">
+                                    <div class="step-number">1</div>
+                                    <div class="step-content">
+                                        <h4>Planning Poker Light (6 min)</h4>
+                                        <p><strong>Schat je beste story met je team:</strong></p>
+                                        <ol style="margin-top: 0.5rem;">
+                                            <li>Iedereen kiest stilletjes een getal (1,2,3,5,8,13)</li>
+                                            <li>Tel tot 3 en toon tegelijk (steek vingers op!)</li>
+                                            <li>Verschil? Hoogste en laagste leggen uit waarom</li>
+                                            <li>Bespreek en stem opnieuw</li>
+                                            <li>Herhaal tot consensus!</li>
+                                        </ol>
+                                    </div>
+                                </div>
+                                <div class="step">
+                                    <div class="step-number">2</div>
+                                    <div class="step-content">
+                                        <h4>Schat ook je andere stories (4 min)</h4>
+                                        <p>Sneller nu - relatief schatten!</p>
+                                        <p>"Deze is kleiner dan de eerste → 2 punten"</p>
+                                        <p>"Deze is veel groter → 8 punten"</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="content-block" style="margin-top: 2rem;">
+                            <h3>🎤 Presentatie & Reflectie (5 min)</h3>
+                            
+                            <div class="activity-box">
+                                <h4>Story Pitch (3 min)</h4>
+                                <p><strong>2-3 groepen presenteren (1 min per groep):</strong></p>
+                                <ul>
+                                    <li>Lees je beste User Story voor</li>
+                                    <li>Noem 2-3 acceptatiecriteria</li>
+                                    <li>Zeg hoeveel Story Points: "We schatten 5 punten"</li>
+                                </ul>
+                                <p><strong>Klas geeft feedback:</strong> Duidelijk? Begrijpelijk waarom die points?</p>
+                            </div>
+
+                            <div class="three-two-one" style="margin-top: 1rem;">
+                                <div class="tto-item">
+                                    <span class="tto-number">?</span>
+                                    <span class="tto-text"><strong>Vraag:</strong> "Welke persona had de meest interessante needs?" → Discussie!</span>
+                                </div>
+                                <div class="tto-item">
+                                    <span class="tto-number">?</span>
+                                    <span class="tto-text"><strong>Vraag:</strong> "Was het moeilijk om Story Points te schatten?" → Voorbeelden!</span>
+                                </div>
+                                <div class="tto-item">
+                                    <span class="tto-number">?</span>
+                                    <span class="tto-text"><strong>Vraag:</strong> "Waarom is het ZODAT-deel belangrijk?" → Geeft betekenis!</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="highlight-box success" style="margin-top: 1.5rem;">
+                            <div class="highlight-icon">🎯</div>
+                            <div class="highlight-content">
+                                <h4>Wat heb je gemaakt?</h4>
+                                <ul style="margin-top: 0.5rem;">
+                                    <li><strong>User Stories</strong> → Features met betekenis (WHO, WHAT, WHY)</li>
+                                    <li><strong>Acceptatiecriteria</strong> → Checklist wanneer Done</li>
+                                    <li><strong>Story Points</strong> → Inschatting van inspanning</li>
+                                    <li><strong>Planning Poker</strong> → Team schat samen!</li>
+                                </ul>
+                                <p style="margin-top: 1rem; font-weight: 600;">
+                                    Van "feature lijst" → naar "stories met context"! 
+                                    Nu weet je niet alleen WÁT, maar ook WAAROM! ✨
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-section">
+                <div class="accordion-header">
+                    <div class="accordion-header-left">
+                        <div class="accordion-number">5</div>
+                        <div class="accordion-title-wrapper">
+                            <h2 class="accordion-title">🎲 Story Points</h2>
+                            <div class="accordion-subtitle">
+                                <span>⏱️ 5 min</span> • <span>📊 Schatten</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-icon">▼</div>
+                </div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <p><strong>Story Points</strong> = Schatten van <strong>complexiteit</strong> (NIET tijd!)</p>
+                        <p><strong>Fibonacci:</strong> 1, 2, 3, 5, 8, 13</p>
+                        <ul>
+                            <li><strong>1-2:</strong> Makkelijk, snel</li>
+                            <li><strong>3-5:</strong> Gemiddeld</li>
+                            <li><strong>8-13:</strong> Complex, veel werk</li>
+                        </ul>
+                        <div class="comparison-grid">
+                            <div class="comparison-card bad">
+                                <div class="comparison-icon">⏰</div>
+                                <h4>In Uren</h4>
+                                <p>Iedereen werkt verschillend snel</p>
+                                <p class="comparison-result">→ Druk!</p>
+                            </div>
+                            <div class="comparison-card good">
+                                <div class="comparison-icon">🎯</div>
+                                <h4>In Story Points</h4>
+                                <p>Meet complexiteit, relatief</p>
+                                <p class="comparison-result">→ Team leert!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-section">
+                <div class="accordion-header">
+                    <div class="accordion-header-left">
+                        <div class="accordion-number">6</div>
+                        <div class="accordion-title-wrapper">
+                            <h2 class="accordion-title">🎯 Afsluiting</h2>
+                            <div class="accordion-subtitle">
+                                <span>⏱️ 5 min</span> • <span>📝 Samenvatting</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-icon">▼</div>
+                </div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="content-block">
+                            <h3>Wat heb je geleerd?</h3>
+                            <ul>
+                                <li>✍️ <strong>User Story format:</strong> Als een [wie]... Wil ik [wat]... Zodat [waarom]</li>
+                                <li>💎 <strong>Focus op waarde:</strong> Het ZODAT geeft betekenis!</li>
+                                <li>✅ <strong>Acceptatiecriteria:</strong> Checklist wanneer Done</li>
+                                <li>🎲 <strong>Story Points:</strong> Inspanning (Fibonacci: 1,2,3,5,8,13)</li>
+                                <li>🤝 <strong>Planning Poker:</strong> Team schat samen!</li>
+                            </ul>
+                        </div>
+
+                        <div class="highlight-box success" style="margin-top: 1.5rem;">
+                            <div class="highlight-icon">🚀</div>
+                            <div class="highlight-content">
+                                <h4>De Volledige Playlist App Journey!</h4>
+                                <p style="margin-top: 0.5rem;">Les 1-5 compleet! 🎉</p>
+                                <table style="width: 100%; margin-top: 0.75rem; font-size: 0.9rem;">
+                                    <tr><td style="padding: 0.3rem;">Les 1 → Playlists 🎵</td></tr>
+                                    <tr><td style="padding: 0.3rem;">Les 2 → App Design 📱</td></tr>
+                                    <tr><td style="padding: 0.3rem;">Les 3 → Features ⚙️</td></tr>
+                                    <tr><td style="padding: 0.3rem;">Les 4 → Backlog 📋</td></tr>
+                                    <tr style="background: rgba(139, 92, 246, 0.2);"><td style="padding: 0.3rem;">Les 5 → User Stories ✍️</td></tr>
+                                </table>
+                                <p style="margin-top: 1rem; font-weight: 600;">Klaar voor Les 6: SHOWTIME! 🌟</p>
+                            </div>
+                        </div>
+
+                        <div class="content-block" style="margin-top: 1.5rem;">
+                            <h3>👀 Preview Les 6: DE FINALE!</h3>
+                            <blockquote>
+                                "Volgende keer is het <strong>SHOWTIME!</strong> 🌟
+                                <br><br>
+                                Les 6 is de <strong>Complete Sprint</strong> - je draait een echte sprint van A tot Z!
+                                <br><br>
+                                Je gaat een <strong>nieuwe feature toevoegen</strong> aan de Playlist App:
+                                <br>• Kies als team: Collaborative Editing? AI Recommendations? Live Lyrics?
+                                <br>• Plan de Sprint (wat gaan we maken?)
+                                <br>• Bouw de feature (echt ontwerpen!)
+                                <br>• Demo aan de klas (pitch je feature!)
+                                <br>• Retrospective (wat leerden we?)
+                                <br><br>
+                                Dit wordt jullie <strong>eindproject</strong> - alles wat je geleerd hebt komt samen! 
+                                <br><br>
+                                <strong>→ Bereid je voor om te shinen! 🚀</strong>"
+                            </blockquote>
+                        </div>
+                    </div>
+                </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="lesson-navigation-bottom">
+                <a href="les4.html" class="nav-button secondary">
+                    <span>←</span> Les 4: Scrum Artifacts
+                </a>
+                <a href="les6.html" class="nav-button primary">
+                    Les 6: Complete Sprint 🌟 <span>→</span>
+                </a>
+            </div>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <span class="logo-icon">🚀</span>
+                <span class="logo-text">Scrum Academy</span>
+            </div>
+            <p class="footer-text">Gemaakt voor eerstejaars studenten. Veel succes met leren! 💪</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="lesson-script.js"></script>
+</body>
+</html>

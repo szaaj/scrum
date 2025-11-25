@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Les 1: Wat is Scrum? - Accordion Demo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="lesson-style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body data-lesson-id="les1">
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon">🚀</span>
+                <span class="logo-text">Scrum Academy</span>
+            </div>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="index.html#lessen" class="nav-link active">Lessen</a>
+                <a href="index.html#over" class="nav-link">Over</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Lesson Header -->
+    <section class="lesson-header">
+        <div class="lesson-header-content">
+            <div class="breadcrumbs">
+                <a href="index.html">Home</a>
+                <span class="breadcrumb-separator">›</span>
+                <a href="index.html#lessen">Lessen</a>
+                <span class="breadcrumb-separator">›</span>
+                <span class="breadcrumb-current">Les 1</span>
+            </div>
+
+            <div class="lesson-header-main">
+                <div class="lesson-header-left">
+                    <div class="lesson-badge">Les 1 van 6</div>
+                    <h1 class="lesson-header-title">Wat is Scrum? 🎯</h1>
+                    <p class="lesson-header-description">
+                        Ontdek de basics: Wat is Scrum? Waterval vs Agile, de 3 pilaren, 
+                        en ervaar iteratief werken met de Playlist Challenge! 🎵
+                    </p>
+                    <div class="lesson-meta-large">
+                        <div class="meta-item">
+                            <span class="meta-icon">⏱️</span>
+                            <div class="meta-content">
+                                <div class="meta-label">Duur</div>
+                                <div class="meta-value">60 minuten</div>
+                            </div>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-icon">📊</span>
+                            <div class="meta-content">
+                                <div class="meta-label">Niveau</div>
+                                <div class="meta-value">Beginner</div>
+                            </div>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-icon">🎯</span>
+                            <div class="meta-content">
+                                <div class="meta-label">Type</div>
+                                <div class="meta-value">Intro + Challenge</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lesson-header-visual">
+                    <div class="lesson-icon-large">🚀</div>
+                </div>
+            </div>
+
+            <div class="lesson-progress">
+                <a href="index.html" class="lesson-nav-btn">
+                    <span class="nav-arrow">←</span>
+                    <span class="nav-text">Terug</span>
+                </a>
+                <div class="progress-dots">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+                <a href="les2.html" class="lesson-nav-btn">
+                    <span class="nav-text">Volgende Les</span>
+                    <span class="nav-arrow">→</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lesson Content -->
+    <div class="lesson-container">
+        <!-- Sidebar -->
+        <aside class="lesson-sidebar">
+            <div class="sidebar-sticky">
+                <h3 class="sidebar-title">In deze les</h3>
+
+                <!-- 4 Gouden Groepsregels -->
+                <div class="sidebar-card" style="background: rgba(139, 92, 246, 0.1); border: 2px solid var(--primary); margin-bottom: 1.5rem;">
+                    <h4 style="color: var(--primary); margin-bottom: 1rem;">📜 4 Gouden Regels</h4>
+                    <div style="display: flex; flex-direction: column; gap: 0.5rem; font-size: 0.875rem;">
+                        <div>📱 <strong>Telefoons weg</strong></div>
+                        <div>🎧 <strong>Iedereen doet mee</strong></div>
+                        <div>🤝 <strong>Respecteer elkaar</strong></div>
+                        <div>⏰ <strong>Let op de tijd</strong></div>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content with Accordions -->
+        <main class="lesson-content">
+            <!-- Controls -->
+            <div class="accordion-controls">
+                <button id="expandAll" class="accordion-control-btn">📂 Alles Openen</button>
+                <button id="collapseAll" class="accordion-control-btn">📁 Alles Sluiten</button>
+            </div>
+
+            <!-- 1. Leerdoelen -->
+            <div class="accordion-section">
+                <div class="accordion-header">
+                    <div class="accordion-header-left">
+                        <div class="accordion-number">1</div>
+                        <div class="accordion-title-wrapper">
+                            <h2 class="accordion-title">🎯 Leerdoelen</h2>
+                            <div class="accordion-subtitle">
+                                <span>⏱️ 2 min</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-icon">▼</div>
+                </div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="info-box info-primary">
+                            <p class="info-title">Na deze les kan je:</p>
+                            <ul class="checklist">
+                                <li>✅ <strong>Beschrijven</strong> wat Scrum is en <strong>minimaal 2 redenen</strong> noemen waarom bedrijven het gebruiken</li>
+                                <li>✅ Het verschil tussen waterval en Agile <strong>uitleggen</strong> en <strong>1 voor- en nadeel</strong> van elk benoemen</li>
+                                <li>✅ De 3 pilaren van Scrum (Transparantie, Inspectie, Aanpassing) <strong>beschrijven</strong> en <strong>per pilaar minimaal 1 concreet voorbeeld</strong> geven uit de Playlist Challenge</li>
+                                <li>✅ In een groep van 2-4 personen <strong>samenwerken</strong> en je playlist <strong>minimaal 2x verbeteren</strong> op basis van feedback</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. Opening -->
+            <div class="accordion-section">
+                <div class="accordion-header">
+                    <div class="accordion-header-left">
+                        <div class="accordion-number">2</div>
+                        <div class="accordion-title-wrapper">
+                            <h2 class="accordion-title">👋 Opening</h2>
+                            <div class="accordion-subtitle">
+                                <span>⏱️ 5 min</span> • <span>💬 Verwachtingen & Groepsregels</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-icon">▼</div>
+                </div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="content-block">
+                            <h3>Welkom! 🎉</h3>
+                            <p>Dit is de eerste van 6 lessen over Scrum. Vandaag beginnen we met de basis!</p>
+                        </div>
+
+                        <div class="content-block">
+                            <h3>⚠️ Belangrijk: Dit is nieuw voor jullie</h3>
+                            <p>Dit is waarschijnlijk de eerste keer dat jullie <strong>echt in groepen gaan werken</strong> op school. 
+                            Dat is spannend en kan lastig zijn. Dat is normaal! 💪</p>
+                        </div>
+
+                        <div class="highlight-box primary">
+                            <div class="highlight-icon">📜</div>
+                            <div class="highlight-content">
+                                <h4>🌟 De 4 Gouden Groepsregels</h4>
+                                <p>Deze regels gelden de hele cursus:</p>
+                            </div>
+                        </div>
+
+                        <div class="rules-grid">
+                            <div class="rule-card">
+                                <div class="rule-icon">📱</div>
+                                <h4>1. Telefoons weg</h4>
+                                <p>Tenzij de opdracht het vereist (zoals vandaag!)</p>
+                            </div>
+                            <div class="rule-card">
+                                <div class="rule-icon">🎧</div>
+                                <h4>2. Iedereen doet mee</h4>
+                                <p>Geen toeschouwers. Iedereen draagt bij!</p>
+                            </div>
+                            <div class="rule-card">
+                                <div class="rule-icon">🤝</div>
+                                <h4>3. Respecteer elkaar</h4>
+                                <p>Luister, laat uitspreken, wees aardig</p>
+                            </div>
+                            <div class="rule-card">
+                                <div class="rule-icon">⏰</div>
+                                <h4>4. Let op de tijd</h4>
+                                <p>Blijf gefocust op de opdracht</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. Theorie: Wat is Scrum? -->
+            <div class="accordion-section">
+                <div class="accordion-header">
+                    <div class="accordion-header-left">
+                        <div class="accordion-number">3</div>
+                        <div class="accordion-title-wrapper">
+                            <h2 class="accordion-title">📚 Wat is Scrum?</h2>
+                            <div class="accordion-subtitle">
+                                <span>⏱️ 7 min</span> • <span>📖 Theorie & Voorbeelden</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-icon">▼</div>
+                </div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="highlight-box success">
+                            <div class="highlight-icon">🎯</div>
+                            <div class="highlight-content">
+                                <h4>Scrum in 1 zin</h4>
+                                <p><strong>Scrum</strong> = Een manier om samen te werken waarbij je in kleine stappen werkt, 
+                                regelmatig controleert of het goed gaat, en steeds verbetert.</p>
+                            </div>
+                        </div>
+
+                        <div class="content-block">
+                            <h3>🎮 Voorbeeld uit jullie wereld</h3>
+                            <p>Stel je voor: Je speelt een game. Elke level...</p>
+                            <ul>
+                                <li>✅ Probeer je iets nieuws</li>
+                                <li>✅ Zie je of het werkt</li>
+                                <li>✅ Leer je van je fouten</li>
+                                <li>✅ Probeer je het volgende level beter</li>
+                            </ul>
+                            <p><strong>Dat is Scrum!</strong> Niet in één keer perfect, maar steeds een beetje beter.</p>
+                        </div>
+
+                        <div class="info-box info-primary">
+                            <p><strong>💡 Waar wordt Scrum gebruikt?</strong></p>
+                            <ul>
+                                <li>Apps maken (TikTok, Instagram, Spotify)</li>
+                                <li>Games bouwen (Fortnite updates!)</li>
+                                <li>Websites ontwikkelen</li>
+                                <li>Marketing campagnes</li>
+                                <li>Eigenlijk overal waar je samenwerkt!</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. Waterval vs Agile -->
+            <div class="accordion-section">
+                <div class="accordion-header">
+                    <div class="accordion-header-left">
+                        <div class="accordion-number">4</div>
+                        <div class="accordion-title-wrapper">
+                            <h2 class="accordion-title">🌊 Waterval vs Agile</h2>
+                            <div class="accordion-subtitle">
+                                <span>⏱️ 8 min</span> • <span>⚖️ Vergelijking</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-icon">▼</div>
+                </div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="comparison-grid">
+                            <div class="comparison-card bad">
+                                <div class="comparison-icon">🌊</div>
+                                <h4>Traditioneel (Waterval)</h4>
+                                <p><strong>Hoe werkt het?</strong></p>
+                                <ol>
+                                    <li>Maak een volledig plan</li>
+                                    <li>Werk het helemaal uit</li>
+                                    <li>Laat het eindresultaat zien</li>
+                                    <li>Hoop dat de klant blij is</li>
+                                </ol>
+                                <p class="comparison-result">❌ Probleem: Als het niet goed is, is alles voor niets!</p>
+                            </div>
+                            <div class="comparison-card good">
+                                <div class="comparison-icon">🚀</div>
+                                <h4>Agile/Scrum</h4>
+                                <p><strong>Hoe werkt het?</strong></p>
+                                <ol>
+                                    <li>Maak een klein stukje</li>
+                                    <li>Laat het zien aan de klant</li>
+                                    <li>Verzamel feedback</li>
+                                    <li>Pas aan en maak volgende stuk</li>
+                                </ol>
+                                <p class="comparison-result">✅ Voordeel: Je kunt bijsturen! Minder verspilling!</p>
+                            </div>
+                        </div>
+
+                        <div class="visual-box">
+                            <h4>📱 Real Life Voorbeeld: Netflix</h4>
+                            <p><strong>Waterval aanpak:</strong> "We maken de perfecte app in 1 jaar en lanceren dan."<br>
+                            → Als gebruikers het niet leuk vinden? 1 jaar weggegooid! 😱</p>
+                            <p><strong>Agile/Scrum aanpak:</strong> "We lanceren een basis versie, vragen feedback, 
+                            voegen elke 2 weken nieuwe features toe."<br>
+                            → Zo is Netflix geworden wat het nu is! 🎉</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5. De 3 Pilaren -->
+            <div class="accordion-section">
+                <div class="accordion-header">
+                    <div class="accordion-header-left">
+                        <div class="accordion-number">5</div>
+                        <div class="accordion-title-wrapper">
+                            <h2 class="accordion-title">🏛️ De 3 Pilaren van Scrum</h2>
+                            <div class="accordion-subtitle">
+                                <span>⏱️ 10 min</span> • <span>🎯 Kern Concept</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-icon">▼</div>
+                </div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="highlight-box primary">
+                            <div class="highlight-icon">🏛️</div>
+                            <div class="highlight-content">
+                                <h4>Scrum rust op 3 pilaren</h4>
+                                <p>Als een gebouw op 3 pijlers staat, zo staat Scrum op deze 3 principes!</p>
+                            </div>
+                        </div>
+
+                        <div class="pillars-grid">
+                            <div class="pillar-card">
+                                <div class="pillar-number">1</div>
+                                <div class="pillar-icon">🔍</div>
+                                <h3>Transparantie</h3>
+                                <p class="pillar-definition">Iedereen ziet wat er gebeurt</p>
+                                <div class="pillar-example">
+                                    <strong>Voorbeeld:</strong>
+                                    <p>Bij Netflix: Iedereen in het team ziet welke features er gemaakt worden.</p>
+                                </div>
+                                <div class="pillar-practice">
+                                    <strong>In praktijk:</strong>
+                                    <p>Werk zichtbaar maken (bord, app), eerlijk zijn over problemen</p>
+                                </div>
+                            </div>
+
+                            <div class="pillar-card">
+                                <div class="pillar-number">2</div>
+                                <div class="pillar-icon">🔎</div>
+                                <h3>Inspectie</h3>
+                                <p class="pillar-definition">Regelmatig checken hoe het gaat</p>
+                                <div class="pillar-example">
+                                    <strong>Voorbeeld:</strong>
+                                    <p>Netflix checkt elk 2 weken: Gebruiken mensen de nieuwe feature? Bevalt het?</p>
+                                </div>
+                                <div class="pillar-practice">
+                                    <strong>In praktijk:</strong>
+                                    <p>Dagelijkse check-ins, demo's aan klant, kijken naar cijfers</p>
+                                </div>
+                            </div>
+
+                            <div class="pillar-card">
+                                <div class="pillar-number">3</div>
+                                <div class="pillar-icon">⚡</div>
+                                <h3>Aanpassing</h3>
+                                <p class="pillar-definition">Bijsturen als het nodig is</p>
+                                <div class="pillar-example">
+                                    <strong>Voorbeeld:</strong>
+                                    <p>Netflix ziet: "Niemand gebruikt deze knop" → Ze verwijderen of veranderen het!</p>
+                                </div>
+                                <div class="pillar-practice">
+                                    <strong>In praktijk:</strong>
+                                    <p>Plan aanpassen, anders werken, fouten snel oplossen</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6. Playlist Challenge -->
+            <div class="accordion-section">
+                <div class="accordion-header">
+                    <div class="accordion-header-left">
+                        <div class="accordion-number">6</div>
+                        <div class="accordion-title-wrapper">
+                            <h2 class="accordion-title">🎵 De Playlist Challenge</h2>
+                            <div class="accordion-subtitle">
+                                <span>⏱️ 23 min</span> • <span>🎯 Hands-on Activiteit</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-icon">▼</div>
+                </div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="highlight-box success">
+                            <div class="highlight-icon">🎵</div>
+                            <div class="highlight-content">
+                                <h4>Maak de perfecte schoolfeest playlist!</h4>
+                                <p>In 3 sprints ga je een playlist maken. Elke sprint wordt het beter!</p>
+                            </div>
+                        </div>
+
+                        <p><strong>📱 Materiaal:</strong> Jullie telefoons + post-its</p>
+
+                        <div class="info-box info-warning" style="margin: 1.5rem 0;">
+                            <p><strong>⚠️ Kun je niet in een groep werken?</strong></p>
+                            <p>Geen probleem! Je kunt deze opdracht ook solo doen:</p>
+                            <ul style="margin-top: 0.5rem;">
+                                <li><strong>Sprint 1:</strong> Maak je eigen lijst (zelfde als iedereen)</li>
+                                <li><strong>Sprint 2:</strong> Kijk naar 2 andere lijsten (vraag toestemming) en maak een nieuwe versie door te combineren</li>
+                                <li><strong>Sprint 3:</strong> Vraag 2 klasgenoten om kort feedback te geven (30 sec) en verbeter je lijst</li>
+                            </ul>
+                            <p style="margin-top: 0.5rem;"><strong>Je leert precies hetzelfde:</strong> iteratief werken en verbeteren door feedback! 💪</p>
+                        </div>
+
+                        <h3 style="margin-top: 2rem;">🚀 Sprint 1: Solo (5 min)</h3>
+                        <div class="sprint-card">
+                            <p><strong>Opdracht:</strong> Maak ALLEEN jouw lijst van 10 nummers</p>
+                            <ul>
+                                <li>Geen overleg!</li>
+                                <li>Schrijf elk nummer op een post-it</li>
+                                <li>4 minuten tijd</li>
+                            </ul>
+                            <p><strong>Reflectie:</strong> Hoe voelde dit? Makkelijk of moeilijk?</p>
+                        </div>
+
+                        <h3>🚀 Sprint 2: Samen (7 min)</h3>
+                        <div class="sprint-card">
+                            <p><strong>Opdracht:</strong> Maak samen een nieuwe lijst</p>
+                            <ul>
+                                <li>Bespreek jullie lijsten</li>
+                                <li>Stem democratisch</li>
+                                <li>Maak nieuwe top 10</li>
+                            </ul>
+                            <p><strong>Reflectie:</strong> Was dit makkelijker? Moesten jullie compromissen sluiten?</p>
+                        </div>
+
+                        <h3>🚀 Sprint 3: Met Feedback (8 min)</h3>
+                        <div class="sprint-card featured">
+                            <p><strong>Presenteren:</strong> Elk team top 3 nummers (1 min per team)</p>
+                            <p><strong>Feedback:</strong> Klas geeft 👍/👎 en suggesties</p>
+                            <p><strong>Aanpassen:</strong> Verbeter je playlist!</p>
+                            <p><strong>Reflectie:</strong> Welke sprint was het best? Waarom?</p>
+                        </div>
+
+                        <div class="info-box info-success">
+                            <p><strong>🎯 Dit leerde je net:</strong></p>
+                            <ul>
+                                <li>✅ <strong>Transparantie:</strong> Jullie deelden alle lijsten</li>
+                                <li>✅ <strong>Inspectie:</strong> Jullie checkten elke sprint</li>
+                                <li>✅ <strong>Aanpassing:</strong> Jullie verbeterden elke keer</li>
+                            </ul>
+                            <p><strong>Dat is Scrum! 🎉</strong></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 7. Reflectie -->
+            <div class="accordion-section">
+                <div class="accordion-header">
+                    <div class="accordion-header-left">
+                        <div class="accordion-number">8</div>
+                        <div class="accordion-title-wrapper">
+                            <h2 class="accordion-title">💭 Reflectie</h2>
+                            <div class="accordion-subtitle">
+                                <span>⏱️ 5 min</span> • <span>🤔 Terugkijken</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-icon">▼</div>
+                </div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="content-block">
+                            <h3>Reflecteer in 3 stappen</h3>
+                            <p>We gaan nu terugkijken op wat je hebt geleerd. Dit helpt je om het beter te onthouden!</p>
+                        </div>
+
+                        <div class="steps-list">
+                            <div class="step">
+                                <div class="step-number">1</div>
+                                <div class="step-content">
+                                    <h4>🧠 Individueel (2 min)</h4>
+                                    <p><strong>Schrijf in je schrift of op een papiertje:</strong></p>
+                                    <ul>
+                                        <li>Noem de 3 pilaren van Scrum (zonder terug te kijken!)</li>
+                                        <li>Welke pilaar zag je het duidelijkst in de Playlist Challenge?</li>
+                                        <li>Wat vond je moeilijk vandaag?</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="step">
+                                <div class="step-number">2</div>
+                                <div class="step-content">
+                                    <h4>👥 In je groep (2 min)</h4>
+                                    <p><strong>Bespreek samen:</strong></p>
+                                    <ul>
+                                        <li>"Hoe werkten we samen? Wat ging goed?"</li>
+                                        <li>"Wat zou ik volgende les anders doen?"</li>
+                                        <li>"Gebruikten we alle 3 de pilaren? Hoe?"</li>
+                                    </ul>
+                                    <p class="step-note">💡 Iedereen komt aan het woord - max 30 sec per persoon</p>
+                                </div>
+                            </div>
+
+                            <div class="step">
+                                <div class="step-number">3</div>
+                                <div class="step-content">
+                                    <h4>🎤 Klassikaal (1 min)</h4>
+                                    <p><strong>2-3 studenten delen kort:</strong></p>
+                                    <ul>
+                                        <li>Wat is je belangrijkste inzicht van vandaag?</li>
+                                        <li>Waar zou je Scrum nog meer kunnen gebruiken? (buiten apps/muziek)</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="highlight-box success" style="margin-top: 1.5rem;">
+                            <p><strong>✅ Check jezelf:</strong></p>
+                            <p>Kun je aan een vriend uitleggen wat de 3 pilaren van Scrum zijn met voorbeelden? Zo ja, dan heb je de basis te pakken! 💪</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 8. Afsluiting -->
+            <div class="accordion-section">
+                <div class="accordion-header">
+                    <div class="accordion-header-left">
+                        <div class="accordion-number">8</div>
+                        <div class="accordion-title-wrapper">
+                            <h2 class="accordion-title">🎯 Afsluiting</h2>
+                            <div class="accordion-subtitle">
+                                <span>⏱️ 5 min</span> • <span>📝 Samenvatting</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-icon">▼</div>
+                </div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="content-block">
+                            <h3>Wat heb je geleerd?</h3>
+                            <ul>
+                                <li>🎯 <strong>Scrum</strong> = Samenwerken in kleine stappen</li>
+                                <li>🌊 <strong>Agile > Waterval</strong> = Flexibel bijsturen werkt beter</li>
+                                <li>🏛️ <strong>3 Pilaren:</strong> Transparantie, Inspectie, Aanpassing</li>
+                                <li>🎵 <strong>Iteratief werken</strong> = Elke sprint beter!</li>
+                                <li>🤝 <strong>Samenwerken</strong> = Is wennen, maar je komt er!</li>
+                            </ul>
+                        </div>
+
+                        <div class="activity-box">
+                            <h4>📝 Exit Ticket: 3-2-1 Methode</h4>
+                            <p>Schrijf op een papiertje:</p>
+                            <div class="three-two-one">
+                                <div class="tto-item">
+                                    <span class="tto-number">3</span>
+                                    <span class="tto-text">Dingen die je hebt geleerd</span>
+                                </div>
+                                <div class="tto-item">
+                                    <span class="tto-number">2</span>
+                                    <span class="tto-text">Vragen die je nog hebt</span>
+                                </div>
+                                <div class="tto-item">
+                                    <span class="tto-number">1</span>
+                                    <span class="tto-text">Ding dat je wil onthouden</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="content-block">
+                            <h3>👀 Preview Les 2</h3>
+                            <blockquote>
+                                "Volgende keer leren we de <strong>3 Scrum Rollen</strong>: 
+                                Product Owner, Scrum Master en Development Team. 
+                                <br><br>
+                                Jullie gaan de playlist uit Les 1 upgraden naar een echte APP! 
+                                Van muzieklijst naar app ontwerp! 📱🎵"
+                            </blockquote>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Navigation -->
+            <div class="lesson-navigation-bottom">
+                <a href="index.html" class="nav-button secondary">
+                    <span>←</span> Terug naar Home
+                </a>
+                <a href="les2.html" class="nav-button primary">
+                    Les 2: Scrum Rollen <span>→</span>
+                </a>
+            </div>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <span class="logo-icon">🚀</span>
+                <span class="logo-text">Scrum Academy</span>
+            </div>
+            <p class="footer-text">
+                Gemaakt voor eerstejaars studenten. Veel succes met leren! 💪
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="lesson-script.js"></script>
+</body>
+</html>

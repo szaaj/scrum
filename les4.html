@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Les 4: Scrum Artifacts - Scrum Academy</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="lesson-style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body data-lesson-id="les4">
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon">🚀</span>
+                <span class="logo-text">Scrum Academy</span>
+            </div>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="index.html#lessen" class="nav-link active">Lessen</a>
+                <a href="index.html#over" class="nav-link">Over</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <section class="lesson-header">
+        <div class="lesson-header-content">
+            <div class="breadcrumbs">
+                <a href="index.html">Home</a>
+                <span class="breadcrumb-separator">›</span>
+                <a href="index.html#lessen">Lessen</a>
+                <span class="breadcrumb-separator">›</span>
+                <span class="breadcrumb-current">Les 4</span>
+            </div>
+            <div class="lesson-header-main">
+                <div class="lesson-header-left">
+                    <div class="lesson-badge">Les 4 van 6</div>
+                    <h1 class="lesson-header-title">Scrum Artifacts</h1>
+                    <p class="lesson-header-description">
+                        Product Backlog, Sprint Backlog en Increment. De werkinstrumenten van Scrum. 
+                        Beheer je Playlist App backlog! 📋
+                    </p>
+                    <div class="lesson-meta-large">
+                        <div class="meta-item">
+                            <span class="meta-icon">⏱️</span>
+                            <div class="meta-content">
+                                <div class="meta-label">Duur</div>
+                                <div class="meta-value">60 minuten</div>
+                            </div>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-icon">📊</span>
+                            <div class="meta-content">
+                                <div class="meta-label">Niveau</div>
+                                <div class="meta-value">Gemiddeld</div>
+                            </div>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-icon">🎯</span>
+                            <div class="meta-content">
+                                <div class="meta-label">Type</div>
+                                <div class="meta-value">Workshop</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lesson-header-visual">
+                    <div class="lesson-icon-large">📋</div>
+                </div>
+            </div>
+            <div class="lesson-progress">
+                <a href="les3.html" class="lesson-nav-btn">
+                    <span class="nav-arrow">←</span>
+                    <span class="nav-text">Vorige Les</span>
+                </a>
+                <div class="progress-dots">
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+                <a href="les5.html" class="lesson-nav-btn">
+                    <span class="nav-text">Volgende Les</span>
+                    <span class="nav-arrow">→</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <div class="lesson-container">
+        <aside class="lesson-sidebar">
+            <div class="sidebar-sticky">
+                <h3 class="sidebar-title">In deze les</h3>
+
+                <!-- 4 Gouden Groepsregels -->
+                <div class="sidebar-card" style="background: rgba(139, 92, 246, 0.1); border: 2px solid var(--primary); margin-bottom: 1.5rem;">
+                    <h4 style="color: var(--primary); margin-bottom: 1rem;">📜 4 Gouden Regels</h4>
+                    <div style="display: flex; flex-direction: column; gap: 0.5rem; font-size: 0.875rem;">
+                        <div>📱 <strong>Telefoons weg</strong></div>
+                        <div>🎧 <strong>Iedereen doet mee</strong></div>
+                        <div>🤝 <strong>Respecteer elkaar</strong></div>
+                        <div>⏰ <strong>Let op de tijd</strong></div>
+                    </div>
+                </div>
+
+            </div>
+        </aside>
+
+        <main class="lesson-content">
+            <div class="accordion-controls">
+                <button id="expandAll" class="accordion-control-btn">📂 Alles Openen</button>
+                <button id="collapseAll" class="accordion-control-btn">📁 Alles Sluiten</button>
+            </div>
+
+            <div class="accordion-section">
+                <div class="accordion-header">
+                    <div class="accordion-header-left">
+                        <div class="accordion-number">1</div>
+                        <div class="accordion-title-wrapper">
+                            <h2 class="accordion-title">🎯 Leerdoelen</h2>
+                            <div class="accordion-subtitle">
+                                <span>⏱️ 2 min</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-icon">▼</div>
+                </div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="info-box info-primary">
+                            <p class="info-title">Na deze les kan je:</p>
+                            <ul class="checklist">
+                                <li>✅ De 3 Artifacts (Product Backlog, Sprint Backlog, Increment) uitleggen en zien wat ze doen</li>
+                                <li>✅ Het verschil snappen tussen Product Backlog (alle features) en Sprint Backlog (features voor nu)</li>
+                                <li>✅ Een "Definition of Done" maken: een checklist wanneer iets klaar is</li>
+                                <li>✅ Een lijst met features maken en leren hoe je beslist wat eerst moet (prioriteren met MoSCoW)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-section">
+                <div class="accordion-header">
+                    <div class="accordion-header-left">
+                        <div class="accordion-number">2</div>
+                        <div class="accordion-title-wrapper">
+                            <h2 class="accordion-title">👋 Opening</h2>
+                            <div class="accordion-subtitle">
+                                <span>⏱️ 5 min</span> • <span>💬 Tastbare Dingen</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-icon">▼</div>
+                </div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="highlight-box success">
+                            <div class="highlight-icon">🔗</div>
+                            <div class="highlight-content">
+                                <h4>De Playlist App Journey</h4>
+                                <p><strong>Les 1:</strong> Playlists maken 🎵</p>
+                                <p><strong>Les 2:</strong> App ontwerpen 📱</p>
+                                <p><strong>Les 3:</strong> Features bouwen ⚙️</p>
+                                <p style="margin-top: 0.5rem; font-weight: 600; color: var(--primary);">
+                                    <strong>Les 4:</strong> Features beheren & prioriteren! 📋
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="content-block" style="margin-top: 1.5rem;">
+                            <h3>🔗 Terugblik Les 3</h3>
+                            <p><strong>Snelle check - steek je hand op:</strong></p>
+                            <ul>
+                                <li>"Wat zijn de 5 Scrum Events?" → Sprint, Planning, Daily, Review, Retro ✅</li>
+                                <li>"Welke features bouwden jullie vorige les?" → Shuffle 🔀, Likes ❤️, Share 📤</li>
+                                <li>"Welk Event deed je het vaakst?" → Daily Scrum! (2x per sprint)</li>
+                            </ul>
+                            <p style="margin-top: 1rem;"><strong>"Je hebt nu 3 features. Maar wat als je er 30 wilt hebben? 
+                            Hoe houd je overzicht?" 🤔</strong></p>
+                        </div>
+
+                        <div class="content-block">
+                            <h3>Intro: Artifacts = Tastbare Dingen</h3>
+                            <blockquote>
+                                "Tot nu toe hadden we het over:
+                                <br>• <strong>Rollen</strong> (WIE doet wat?)
+                                <br>• <strong>Events</strong> (WANNEER doen we dingen?)
+                                <br><br>
+                                Vandaag kijken we naar <strong>Artifacts</strong> - de tastbare dingen die je MAAKT in Scrum.
+                                <br><br>
+                                Denk aan: Lijsten, overzichten, het product zelf. Alles wat je kunt zien en aanwijzen!"
+                            </blockquote>
+                        </div>
+
+                        <div class="activity-box" style="margin-top: 1.5rem;">
+                            <h4>🎯 Het Probleem</h4>
+                            <p>Jullie Playlist App heeft nu 3 features:</p>
+                            <ul>
+                                <li>✅ Shuffle</li>
+                                <li>✅ Likes</li>
+                                <li>✅ Share</li>
+                            </ul>
+                            <p style="margin-top: 0.75rem;"><strong>Maar er zijn NOG VEEL MEER mogelijkheden:</strong></p>
+                            <ul>
+                                <li>Offline mode?</li>
+                                <li>Spotify koppelen?</li>
+                                <li>Collaborative editing?</li>
+                                <li>AI aanbevelingen?</li>
+                                <li>Lyrics tonen?</li>
+                                <li>... en nog 50 andere ideeën!</li>
+                            </ul>
+                            <p style="margin-top: 0.75rem; font-weight: 600;">
+                                ❓ Hoe bepaal je WAT je EERST maakt? Hoe houd je overzicht? 
+                                Hoe weet je dat iets echt 'Done' is?
+                            </p>
+                            <p style="margin-top: 0.5rem;"><strong>→ Daarvoor gebruik je Scrum Artifacts! 📋</strong></p>
+                        </div>
+
+                        <div class="info-box info-primary" style="margin-top: 1.5rem;">
+                            <p><strong>💡 Vandaag leer je:</strong></p>
+                            <ul>
+                                <li><strong>Product Backlog</strong> → De grote wensenlijst met ALLE features</li>
+                                <li><strong>Sprint Backlog</strong> → Wat pakken we DEZE sprint?</li>
+                                <li><strong>Definition of Done</strong> → Wanneer is een feature echt af?</li>
+                            </ul>
+                            <p style="margin-top: 0.5rem;">Van chaos naar controle! 🎯</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-section">
+                <div class="accordion-header">
+                    <div class="accordion-header-left">
+                        <div class="accordion-number">3</div>
+                        <div class="accordion-title-wrapper">
+                            <h2 class="accordion-title">📚 De 3 Scrum Artifacts</h2>
+                            <div class="accordion-subtitle">
+                                <span>⏱️ 15 min</span> • <span>📋 Backlog → Sprint → Increment</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-icon">▼</div>
+                </div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="highlight-box primary">
+                            <div class="highlight-icon">📋</div>
+                            <div class="highlight-content">
+                                <h4>3 Artifacts, 1 Flow</h4>
+                                <p>De artifacts hangen samen: <strong>Product Backlog</strong> → <strong>Sprint Backlog</strong> → <strong>Increment</strong></p>
+                            </div>
+                        </div>
+                        <div class="pillars-grid">
+                            <div class="pillar-card">
+                                <div class="pillar-number">1</div>
+                                <div class="pillar-icon">📃</div>
+                                <h3>Product Backlog</h3>
+                                <p class="pillar-definition">De Wensenlijst - ALLES</p>
+                                <div class="pillar-example">
+                                    <strong>Wat staat erin?</strong>
+                                    <ul>
+                                        <li>Alle features</li>
+                                        <li>Bugs</li>
+                                        <li>Verbeteringen</li>
+                                        <li>Geordend op prioriteit</li>
+                                    </ul>
+                                </div>
+                                <div class="pillar-practice">
+                                    <strong>Voorbeeld:</strong>
+                                    <p>Sinterklaas verlanglijst! ALLES erop.</p>
+                                </div>
+                            </div>
+                            <div class="pillar-card">
+                                <div class="pillar-number">2</div>
+                                <div class="pillar-icon">📝</div>
+                                <h3>Sprint Backlog</h3>
+                                <p class="pillar-definition">Het Plan voor DEZE sprint</p>
+                                <div class="pillar-example">
+                                    <strong>Wat staat erin?</strong>
+                                    <ul>
+                                        <li>Geselecteerde items</li>
+                                        <li>Plus: Plan HOE</li>
+                                        <li>Taken per item</li>
+                                        <li>Wie doet wat</li>
+                                    </ul>
+                                </div>
+                                <div class="pillar-practice">
+                                    <strong>Voorbeeld:</strong>
+                                    <p>Boodschappenlijst voor VANDAAG!</p>
+                                </div>
+                            </div>
+                            <div class="pillar-card">
+                                <div class="pillar-number">3</div>
+                                <div class="pillar-icon">📦</div>
+                                <h3>Increment</h3>
+                                <p class="pillar-definition">Het werkende product</p>
+                                <div class="pillar-example">
+                                    <strong>Wat is het?</strong>
+                                    <ul>
+                                        <li>Product na sprint</li>
+                                        <li>MOET werkend zijn</li>
+                                        <li>Voldoet aan DoD</li>
+                                        <li>Potentieel releasable</li>
+                                    </ul>
+                                </div>
+                                <div class="pillar-practice">
+                                    <strong>Voorbeeld:</strong>
+                                    <p>Software die je ECHT kunt gebruiken!</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="info-box info-success">
+                            <p><strong>💡 Onthoud:</strong></p>
+                            <p><strong>Product Backlog</strong> = Verlanglijst (lang)<br>
+                            <strong>Sprint Backlog</strong> = Vandaag (kort, focus)<br>
+                            <strong>Increment</strong> = Gekocht (werkend!)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. Workshop: Playlist App Backlog -->
+            <div class="accordion-section">
+                <div class="accordion-header">
+                    <div class="accordion-header-left">
+                        <div class="accordion-number">4</div>
+                        <div class="accordion-title-wrapper">
+                            <h2 class="accordion-title">🎵 Workshop: Playlist App Backlog</h2>
+                            <div class="accordion-subtitle">
+                                <span>⏱️ 30 min</span> • <span>📋 Van Chaos naar Controle!</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-icon">▼</div>
+                </div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="highlight-box success">
+                            <div class="highlight-icon">🚀</div>
+                            <div class="highlight-content">
+                                <h4>Beheer je Playlist App!</h4>
+                                <p>Je hebt al 3 features gebouwd. Nu ga je de <strong>volledige backlog</strong> maken: 
+                                ALLE mogelijke features, prioriteren, selecteren wat eerst, en bepalen wanneer het "Done" is! 📋</p>
+                            </div>
+                        </div>
+
+                        <div class="info-box info-warning" style="margin: 1.5rem 0;">
+                            <p><strong>⚠️ Kun je niet in een groep werken?</strong></p>
+                            <p>Geen probleem! Je maakt je eigen Product Backlog solo:</p>
+                            
+                            <div style="margin-top: 1rem;">
+                                <strong>📝 Deel 1: Brainstorm (10 min)</strong>
+                                <ul style="margin-top: 0.5rem;">
+                                    <li>Schrijf solo 15-20 features op post-its</li>
+                                    <li>Gebruik voorbeelden van de website</li>
+                                    <li><strong>Check met docent:</strong> "Heb je 15 features?"</li>
+                                </ul>
+                            </div>
+
+                            <div style="margin-top: 1rem;">
+                                <strong>🎯 Deel 2: Prioriteren met MoSCoW (10 min)</strong>
+                                <ul style="margin-top: 0.5rem;">
+                                    <li>Jij bent de Product Owner - jij beslist!</li>
+                                    <li>Maak 4 kolommen: MUST / SHOULD / COULD / WON'T</li>
+                                    <li>Verdeel je features - <strong>max 5-6 in MUST!</strong></li>
+                                    <li><strong>Docent check-in:</strong> "Waarom is dit Must? Leg uit."</li>
+                                </ul>
+                            </div>
+
+                            <div style="margin-top: 1rem;">
+                                <strong>📋 Deel 3: Sprint Backlog (5 min)</strong>
+                                <ul style="margin-top: 0.5rem;">
+                                    <li>Kies top 3-5 uit Must-kolom</li>
+                                    <li>Schrijf op: "Waarom deze 3 eerst?"</li>
+                                </ul>
+                            </div>
+
+                            <div style="margin-top: 1rem;">
+                                <strong>✅ Deel 4: Definition of Done (5 min)</strong>
+                                <ul style="margin-top: 0.5rem;">
+                                    <li>Maak 4 concrete criteria</li>
+                                    <li>Wanneer is een feature klaar?</li>
+                                    <li><strong>Check met docent:</strong> "Zijn ze concreet genoeg?"</li>
+                                </ul>
+                            </div>
+
+                            <p style="margin-top: 1rem;"><strong>💡 Docent check-ins:</strong> Minuut 10, 20 en 30</p>
+                            <p><strong>Je leert precies hetzelfde:</strong> prioriteren en backlog beheren! 💪</p>
+                        </div>
+
+                        <div class="content-block" style="margin-top: 1.5rem;">
+                            <h3>📋 Deel 1: Product Backlog Maken (10 min)</h3>
+                            <p><strong>Doel:</strong> Brainstorm ALLE mogelijke features voor de Playlist App</p>
+
+                            <div class="steps-list">
+                                <div class="step">
+                                    <div class="step-number">1</div>
+                                    <div class="step-content">
+                                        <h4>Groepsindeling</h4>
+                                        <p>Groepen van 4, met rollen (1 Product Owner, 1 Scrum Master, 2 Developers)</p>
+                                    </div>
+                                </div>
+                                <div class="step">
+                                    <div class="step-number">2</div>
+                                    <div class="step-content">
+                                        <h4>Brainstorm Features (5 min)</h4>
+                                        <p><strong>Team brainstormt:</strong> Welke features zou de Playlist App kunnen hebben?</p>
+                                        <p><strong>Schrijf op post-its:</strong> 1 feature per post-it</p>
+                                        <p><strong>Denk aan categorieën:</strong></p>
+                                        <ul>
+                                            <li>🎵 <strong>Muziek Features:</strong> Zoeken, toevoegen, verwijderen, sorteren</li>
+                                            <li>🎨 <strong>Personalisatie:</strong> Thema's, kleuren, avatars, covers</li>
+                                            <li>👥 <strong>Social Features:</strong> Delen, likes, comments, collaborative editing</li>
+                                            <li>🔗 <strong>Integraties:</strong> Spotify, Apple Music, YouTube, TikTok</li>
+                                            <li>🤖 <strong>AI Features:</strong> Aanbevelingen, mood detection, auto-mix</li>
+                                            <li>📱 <strong>Platform:</strong> Offline mode, widgets, notificaties</li>
+                                            <li>📊 <strong>Analytics:</strong> Most played, stats, listening history</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="step">
+                                    <div class="step-number">3</div>
+                                    <div class="step-content">
+                                        <h4>Features Verzamelen (2 min)</h4>
+                                        <p>Leg alle post-its op tafel. Tel hoeveel je hebt!</p>
+                                        <p class="step-note">💡 <strong>Doel:</strong> Minstens 15-20 features!</p>
+                                    </div>
+                                </div>
+                                <div class="step">
+                                    <div class="step-number">4</div>
+                                    <div class="step-content">
+                                        <h4>Quick Check (3 min)</h4>
+                                        <p><strong>Scrum Master faciliteert:</strong> Zijn features duidelijk genoeg?</p>
+                                        <p><strong>Team checkt:</strong> Kan iemand anders begrijpen wat je bedoelt?</p>
+                                        <p class="step-note">❌ "Beter" → Te vaag!<br>✅ "Offline nummers afspelen" → Duidelijk!</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="visual-box" style="margin-top: 1rem;">
+                                <h5>💡 Inspiratie: Mogelijke Features</h5>
+                                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; font-size: 0.9rem;">
+                                    <div>🔀 <strong>Auto shuffle op tijd</strong></div>
+                                    <div>❤️ <strong>Favorite tracks lijst</strong></div>
+                                    <div>📤 <strong>Export naar Spotify</strong></div>
+                                    <div>🎧 <strong>Lyrics integratie</strong></div>
+                                    <div>👥 <strong>Collaborative playlists</strong></div>
+                                    <div>🔥 <strong>Trending tracks</strong></div>
+                                    <div>🎨 <strong>Custom cover upload</strong></div>
+                                    <div>⬇️ <strong>Offline mode</strong></div>
+                                    <div>📊 <strong>Listening statistics</strong></div>
+                                    <div>🤖 <strong>AI music recommendations</strong></div>
+                                    <div>💬 <strong>Comments op tracks</strong></div>
+                                    <div>🔔 <strong>Friend activity feed</strong></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="content-block" style="margin-top: 2rem;">
+                            <h3>🎯 Deel 2: Prioriteren (MoSCoW) (10 min)</h3>
+                            <p><strong>Doel:</strong> Bepaal wat BELANGRIJK is</p>
+
+                            <div class="activity-box">
+                                <h4>De MoSCoW Methode</h4>
+                                
+                                <div class="info-box info-warning" style="margin-bottom: 1rem;">
+                                    <p><strong>💡 Wat is MoSCoW?</strong></p>
+                                    <p>MoSCoW is een <strong>manier om te bepalen wat belangrijk is</strong>. De naam komt van de hoofdletters:</p>
+                                    <ul style="margin-top: 0.5rem;">
+                                        <li><strong>M</strong>ust have = <strong>MOET</strong> erin</li>
+                                        <li><strong>S</strong>hould have = <strong>ZOU</strong> erin moeten</li>
+                                        <li><strong>C</strong>ould have = <strong>KAN</strong> erin</li>
+                                        <li><strong>W</strong>on't have (now) = <strong>NIET</strong> nu, misschien later</li>
+                                    </ul>
+                                    <p style="margin-top: 0.5rem;"><strong>Waarom handig?</strong> Je kunt niet alles tegelijk maken. MoSCoW helpt je kiezen wat je EERST moet doen!</p>
+                                </div>
+
+                                <p><strong>Gebruik 4 categorieën om te prioriteren:</strong></p>
+                                <ul style="margin-top: 0.5rem;">
+                                    <li><strong>🔴 Must Have:</strong> MOET erin, anders geen product</li>
+                                    <li><strong>🟠 Should Have:</strong> Heel belangrijk, maar niet kritiek</li>
+                                    <li><strong>🟡 Could Have:</strong> Leuk om te hebben, als er tijd is</li>
+                                    <li><strong>🟢 Won't Have (now):</strong> Misschien later, nu niet</li>
+                                </ul>
+                                
+                                <div class="sprint-tip" style="margin-top: 1rem;">
+                                    <strong>💡 Snel voorbeeld: Broodje maken</strong><br>
+                                    🔴 <strong>MUST:</strong> Brood + beleg (anders geen broodje!)<br>
+                                    🟠 <strong>SHOULD:</strong> Boter, sla, tomaat<br>
+                                    🟡 <strong>COULD:</strong> Augurk, mosterd<br>
+                                    🟢 <strong>WON'T:</strong> Luxe truffelmayonaise (te duur nu!)
+                                </div>
+                            </div>
+
+                            <div class="steps-list" style="margin-top: 1rem;">
+                                <div class="step">
+                                    <div class="step-number">1</div>
+                                    <div class="step-content">
+                                        <h4>Product Owner Neemt de Lead (3 min)</h4>
+                                        <p><strong>Product Owner bekijkt alle features en denkt:</strong></p>
+                                        <ul>
+                                            <li>"Welke features MOETEN er zijn voor een minimaal werkende app?"</li>
+                                            <li>"Zonder welke features gebruik ik de app niet?"</li>
+                                            <li>"Wat maakt het UNIEK?"</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="step">
+                                    <div class="step-number">2</div>
+                                    <div class="step-content">
+                                        <h4>Team Input (3 min)</h4>
+                                        <p><strong>Team geeft advies:</strong></p>
+                                        <ul>
+                                            <li>"Dit is technisch makkelijk te bouwen"</li>
+                                            <li>"Dit kost veel tijd"</li>
+                                            <li>"Deze twee features lijken op elkaar"</li>
+                                        </ul>
+                                        <p style="margin-top: 0.5rem;"><strong>Maar Product Owner beslist!</strong> Het is zijn/haar product!</p>
+                                    </div>
+                                </div>
+                                <div class="step">
+                                    <div class="step-number">3</div>
+                                    <div class="step-content">
+                                        <h4>Verdelen over Categorieën (4 min)</h4>
+                                        <p><strong>Maak 4 kolommen op tafel/papier:</strong></p>
+                                        <table style="width: 100%; margin-top: 0.5rem; font-size: 0.9rem;">
+                                            <tr>
+                                                <td style="padding: 0.5rem; background: rgba(239, 68, 68, 0.2); border-radius: 0.25rem;">🔴 MUST</td>
+                                                <td style="padding: 0.5rem; background: rgba(249, 115, 22, 0.2); border-radius: 0.25rem;">🟠 SHOULD</td>
+                                                <td style="padding: 0.5rem; background: rgba(234, 179, 8, 0.2); border-radius: 0.25rem;">🟡 COULD</td>
+                                                <td style="padding: 0.5rem; background: rgba(34, 197, 94, 0.2); border-radius: 0.25rem;">🟢 WON'T</td>
+                                            </tr>
+                                        </table>
+                                        <p style="margin-top: 0.5rem;"><strong>Product Owner plaatst elke post-it in één kolom</strong></p>
+                                        <p class="step-note">💡 Niet alles kan MUST zijn! Max 30% in MUST kolom!</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="content-block" style="margin-top: 2rem;">
+                            <h3>📝 Deel 3: Sprint Backlog Maken (5 min)</h3>
+                            <p><strong>Doel:</strong> Wat pakken we DEZE sprint?</p>
+
+                            <div class="activity-box">
+                                <h4>Van Product Backlog → Sprint Backlog</h4>
+                                <p><strong>Situatie:</strong> Je hebt 1 week (5 schooldagen) om features te bouwen</p>
+                                <p style="margin-top: 0.5rem;"><strong>Vraag:</strong> Welke 3-5 features pak je uit de MUST-kolom?</p>
+                            </div>
+
+                            <div class="steps-list" style="margin-top: 1rem;">
+                                <div class="step">
+                                    <div class="step-number">1</div>
+                                    <div class="step-content">
+                                        <h4>Team Selecteert (3 min)</h4>
+                                        <p><strong>Kijk naar je MUST features en kies:</strong></p>
+                                        <ul>
+                                            <li>Neem de top 3-5 MUST features</li>
+                                            <li>Team vraagt zich af: "Lukt dit in 1 week?"</li>
+                                            <li>Zo nee: Haal er één af</li>
+                                        </ul>
+                                        <p style="margin-top: 0.5rem;"><strong>Leg deze apart:</strong> Dit is je Sprint Backlog!</p>
+                                    </div>
+                                </div>
+                                <div class="step">
+                                    <div class="step-number">2</div>
+                                    <div class="step-content">
+                                        <h4>Taken Opsplitsen (2 min)</h4>
+                                        <p><strong>Voor één feature, schrijf op welke taken nodig zijn:</strong></p>
+                                        <p><strong>Voorbeeld feature:</strong> "Offline mode"</p>
+                                        <ul>
+                                            <li>→ Ontwerp hoe het werkt (tekening)</li>
+                                            <li>→ Download button bouwen</li>
+                                            <li>→ Opslag maken voor tracks</li>
+                                            <li>→ Testen op wifi uit</li>
+                                            <li>→ Product Owner demo geven</li>
+                                        </ul>
+                                        <p class="step-note">💡 Zo wordt een grote feature klein en overzichtelijk!</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="content-block" style="margin-top: 2rem;">
+                            <h3>✅ Deel 4: Definition of Done (5 min)</h3>
+                            <p><strong>Doel:</strong> Wanneer is een feature echt "Done"?</p>
+
+                            <div class="highlight-box warning">
+                                <div class="highlight-icon">⚠️</div>
+                                <div class="highlight-content">
+                                    <h4>Het Probleem zonder DoD</h4>
+                                    <p><strong>Developer:</strong> "De shuffle feature is klaar!"</p>
+                                    <p><strong>Product Owner kijkt:</strong> "Maar hij werkt niet op Android? En er zit een bug in? Dit is niet klaar!"</p>
+                                    <p style="margin-top: 0.5rem; font-weight: 600;">
+                                        → Zonder duidelijke definitie = eindeloze discussies! 😤
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="activity-box" style="margin-top: 1rem;">
+                                <h4>Maak jullie Definition of Done (4 min)</h4>
+                                <p><strong>Team beslist samen:</strong> Een feature is "Done" als...</p>
+                                
+                                <div class="visual-box" style="margin-top: 0.75rem;">
+                                    <h5>💡 Voorbeeld DoD voor Playlist App:</h5>
+                                    <ol style="margin-top: 0.5rem;">
+                                        <li>✅ Feature is geschetst/getekend</li>
+                                        <li>✅ Werkt zoals bedoeld (getest!)</li>
+                                        <li>✅ Werkt op iOS EN Android</li>
+                                        <li>✅ Heeft geen bugs</li>
+                                        <li>✅ UI ziet er netjes uit</li>
+                                        <li>✅ Product Owner heeft het geaccepteerd</li>
+                                        <li>✅ Documentatie geschreven (hoe te gebruiken)</li>
+                                    </ol>
+                                </div>
+
+                                <p style="margin-top: 0.75rem;"><strong>Schrijf jullie DoD op:</strong></p>
+                                <p>Maak een checklist die voor ELKE feature geldt!</p>
+                                <p class="step-note">💡 Als één item niet voldaan is → Feature is NIET Done!</p>
+                            </div>
+
+                            <div class="sprint-tip" style="margin-top: 1rem;">
+                                <strong>💡 Pro tip:</strong> Hang je DoD groot op in de klas! 
+                                Bij elke Sprint Review check je: "Voldoet het aan onze DoD?"
+                            </div>
+                        </div>
+
+                        <div class="content-block" style="margin-top: 2rem;">
+                            <h3>💭 Klassikale Reflectie (3 min)</h3>
+                            
+                            <div class="three-two-one">
+                                <div class="tto-item">
+                                    <span class="tto-number">?</span>
+                                    <span class="tto-text"><strong>Vraag:</strong> "Hoeveel features in jullie Product Backlog?" → Tel!</span>
+                                </div>
+                                <div class="tto-item">
+                                    <span class="tto-number">?</span>
+                                    <span class="tto-text"><strong>Vraag:</strong> "Was het moeilijk om te prioriteren?" → Voorbeelden!</span>
+                                </div>
+                                <div class="tto-item">
+                                    <span class="tto-number">?</span>
+                                    <span class="tto-text"><strong>Vraag:</strong> "Waarom is DoD belangrijk?" → Geen discussies!</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="highlight-box success" style="margin-top: 1.5rem;">
+                            <div class="highlight-icon">🎯</div>
+                            <div class="highlight-content">
+                                <h4>Wat heb je net gemaakt?</h4>
+                                <ul style="margin-top: 0.5rem;">
+                                    <li><strong>Product Backlog</strong> → Alle mogelijke features (de wensenlijst!)</li>
+                                    <li><strong>Prioriteiten</strong> → MUST, SHOULD, COULD, WON'T (MoSCoW)</li>
+                                    <li><strong>Sprint Backlog</strong> → Top 3-5 features voor deze sprint</li>
+                                    <li><strong>Definition of Done</strong> → Checklist wanneer iets klaar is</li>
+                                </ul>
+                                <p style="margin-top: 1rem; font-weight: 600;">
+                                    Van chaos → naar georganiseerde backlog! Nu weet je WAT, WANNEER en HOE! 📋✨
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-section">
+                <div class="accordion-header">
+                    <div class="accordion-header-left">
+                        <div class="accordion-number">5</div>
+                        <div class="accordion-title-wrapper">
+                            <h2 class="accordion-title">✅ Definition of Done</h2>
+                            <div class="accordion-subtitle">
+                                <span>⏱️ 5 min</span> • <span>📋 Wanneer klaar?</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-icon">▼</div>
+                </div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="comparison-grid">
+                            <div class="comparison-card bad">
+                                <div class="comparison-icon">❌</div>
+                                <h4>ZONDER DoD</h4>
+                                <p>"De login is klaar!"</p>
+                                <p>"Maar werkt niet op mijn telefoon..."</p>
+                                <p class="comparison-result">→ Discussie!</p>
+                            </div>
+                            <div class="comparison-card good">
+                                <div class="comparison-icon">✅</div>
+                                <h4>MET DoD</h4>
+                                <p>Checkt DoD:</p>
+                                <p>✅ Desktop ✅ Mobile ✅ Getest ✅ Product Owner OK</p>
+                                <p class="comparison-result">→ Duidelijk!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-section">
+                <div class="accordion-header">
+                    <div class="accordion-header-left">
+                        <div class="accordion-number">6</div>
+                        <div class="accordion-title-wrapper">
+                            <h2 class="accordion-title">🎯 Afsluiting</h2>
+                            <div class="accordion-subtitle">
+                                <span>⏱️ 5 min</span> • <span>📝 Samenvatting</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-icon">▼</div>
+                </div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="content-block">
+                            <h3>Wat heb je geleerd?</h3>
+                            <ul>
+                                <li>📃 <strong>Product Backlog</strong> = Alle wensen, geprioriteerd (MoSCoW)</li>
+                                <li>📝 <strong>Sprint Backlog</strong> = Top items voor DEZE sprint + taken</li>
+                                <li>📦 <strong>Increment</strong> = Werkend product na sprint</li>
+                                <li>✅ <strong>Definition of Done</strong> = Duidelijke checklist wanneer klaar</li>
+                                <li>🔄 <strong>De Flow:</strong> Product Backlog → Sprint Backlog → Increment</li>
+                            </ul>
+                        </div>
+
+                        <div class="highlight-box success" style="margin-top: 1.5rem;">
+                            <div class="highlight-icon">🚀</div>
+                            <div class="highlight-content">
+                                <h4>De Complete Playlist App Journey Tot Nu Toe</h4>
+                                <table style="width: 100%; margin-top: 0.75rem;">
+                                    <tr style="border-bottom: 1px solid rgba(255,255,255,0.1);">
+                                        <td style="padding: 0.5rem; font-weight: 600;">Les 1</td>
+                                        <td style="padding: 0.5rem;">Playlist maken</td>
+                                        <td style="padding: 0.5rem;">→ Content + Iteratief 🎵</td>
+                                    </tr>
+                                    <tr style="border-bottom: 1px solid rgba(255,255,255,0.1);">
+                                        <td style="padding: 0.5rem; font-weight: 600;">Les 2</td>
+                                        <td style="padding: 0.5rem;">App ontwerpen</td>
+                                        <td style="padding: 0.5rem;">→ Visual + Rollen 📱</td>
+                                    </tr>
+                                    <tr style="border-bottom: 1px solid rgba(255,255,255,0.1);">
+                                        <td style="padding: 0.5rem; font-weight: 600;">Les 3</td>
+                                        <td style="padding: 0.5rem;">Features bouwen</td>
+                                        <td style="padding: 0.5rem;">→ Functionaliteit + Events ⚙️</td>
+                                    </tr>
+                                    <tr style="background: rgba(139, 92, 246, 0.2);">
+                                        <td style="padding: 0.5rem; font-weight: 600;">Les 4</td>
+                                        <td style="padding: 0.5rem;">Backlog beheren</td>
+                                        <td style="padding: 0.5rem;">→ Organisatie + Artifacts 📋</td>
+                                    </tr>
+                                </table>
+                                <p style="margin-top: 1rem; font-weight: 600;">
+                                    Van idee → ontwerp → features → georganiseerde backlog! 
+                                    <br>Je bent nu een echte Product Manager! 🌱→🌳
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="activity-box" style="margin-top: 1.5rem;">
+                            <h4>📝 Snelle Check: Welk Artifact?</h4>
+                            <p>Welk artifact past bij deze situaties?</p>
+                            <ol>
+                                <li>"Lijst met ALLE features die we ooit willen" → <strong>Product Backlog!</strong></li>
+                                <li>"De 5 features die we DEZE week maken" → <strong>Sprint Backlog!</strong></li>
+                                <li>"De werkende app na de sprint" → <strong>Increment!</strong></li>
+                                <li>"Checklist: Feature is Done als..." → <strong>Definition of Done!</strong></li>
+                            </ol>
+                        </div>
+
+                        <div class="info-box info-success" style="margin-top: 1.5rem;">
+                            <p><strong>💪 Jullie Playlist App is nu:</strong></p>
+                            <ul style="margin-top: 0.5rem;">
+                                <li>✅ Ontworpen (schermen uit Les 2)</li>
+                                <li>✅ Heeft 3 werkende features (uit Les 3)</li>
+                                <li>✅ Heeft complete backlog (15-20+ features!)</li>
+                                <li>✅ Is geprioriteerd (MUST, SHOULD, COULD, WON'T)</li>
+                                <li>✅ Heeft duidelijke DoD</li>
+                            </ul>
+                            <p style="margin-top: 0.75rem;">Maar... hoe BESCHRIJF je features goed? 
+                            Hoe zorg je dat iedereen begrijpt WAAROM een feature belangrijk is?</p>
+                            <p style="margin-top: 0.5rem;"><strong>→ Daarvoor gebruik je User Stories! ✍️</strong></p>
+                        </div>
+
+                        <div class="content-block" style="margin-top: 1.5rem;">
+                            <h3>👀 Preview Les 5</h3>
+                            <p>Vertel enthousiast:</p>
+                            <blockquote>
+                                "Volgende keer leren we <strong>User Stories</strong> schrijven!
+                                <br><br>
+                                Dit is dé Scrum manier om features te beschrijven:
+                                <br><strong>'Als een [type gebruiker]... wil ik [functionaliteit]... zodat [doel]'</strong>
+                                <br><br>
+                                Je gaat User Stories schrijven voor jullie Playlist App vanuit het perspectief van:
+                                <br>• De DJ (die het gebruikt op een feest)
+                                <br>• De organisator (die de playlist samenstelt)  
+                                <br>• De feestganger (die nummers kan liken)
+                                <br><br>
+                                Plus: Je leert <strong>Story Points</strong> - hoe schat je in hoe lang iets duurt?
+                                <br><br>
+                                Van features → naar stories met betekenis! ✍️"
+                            </blockquote>
+                        </div>
+
+                        <div class="info-box info-primary" style="margin-top: 1.5rem;">
+                            <p><strong>✅ Huiswerk (optioneel):</strong></p>
+                            <p>Kies 1 feature uit jullie Product Backlog en bedenk:</p>
+                            <ul style="margin-top: 0.5rem;">
+                                <li><strong>WHO:</strong> Welk type gebruiker heeft deze feature nodig?</li>
+                                <li><strong>WHAT:</strong> Wat wil deze gebruiker kunnen doen?</li>
+                                <li><strong>WHY:</strong> Waarom is dit belangrijk voor hen?</li>
+                            </ul>
+                            <p style="margin-top: 0.5rem;">We gaan dit omzetten naar een User Story in Les 5!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="lesson-navigation-bottom">
+                <a href="les3.html" class="nav-button secondary">
+                    <span>←</span> Les 3: Scrum Events
+                </a>
+                <a href="les5.html" class="nav-button primary">
+                    Les 5: User Stories <span>→</span>
+                </a>
+            </div>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <span class="logo-icon">🚀</span>
+                <span class="logo-text">Scrum Academy</span>
+            </div>
+            <p class="footer-text">Gemaakt voor eerstejaars studenten. Veel succes met leren! 💪</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="lesson-script.js"></script>
+</body>
+</html>
